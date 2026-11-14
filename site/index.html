@@ -24,20 +24,21 @@
 <body>
 <main>
 <h1>ClocheOS packages</h1>
-<p class="lead">Signed packages for ClocheOS: the desktop, Warden Hub and its endpoint agent. Suite <code>@SUITE@</code>, component <code>main</code>, amd64.</p>
+<p class="lead">Signed packages for ClocheOS: the desktop, Warden Hub and its endpoint agent. Suites <code>@SUITE@</code>, component <code>main</code>, amd64.</p>
 
 <h2>Add the repository</h2>
 <pre>sudo curl -fsSLo /usr/share/keyrings/dusk-archive-keyring.gpg \
     https://phlthydelphya.github.io/dusk-apt/dusk-archive-keyring.gpg
 sudo curl -fsSLo /etc/apt/sources.list.d/dusk.sources \
     https://raw.githubusercontent.com/phlthydelphya/dusk-apt/main/keyring/dusk.sources
+sudo sed -i "s/^Suites: .*/Suites: $(. /etc/os-release; echo "$VERSION_CODENAME")/" /etc/apt/sources.list.d/dusk.sources
 sudo apt update
 sudo apt install dusk-archive-keyring</pre>
 <p>The key is trusted for this repository only (<code>Signed-By</code>). Fingerprint: <code>@FPR@</code></p>
 
 <h2>Packages</h2>
 <table>
-<thead><tr><th>Package</th><th>Version</th></tr></thead>
+<thead><tr><th>Package</th><th>Version</th><th>Suite</th></tr></thead>
 <tbody>
 @ROWS@
 </tbody>

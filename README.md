@@ -3,7 +3,7 @@
 The Dusk apt repository: signed packages for DuskOS, served from GitHub
 Pages at https://phlthydelphya.github.io/dusk-apt/.
 
-- `conf/` holds the reprepro configuration (`stonking`, component `main`, amd64; arch-all debs go into amd64).
+- `conf/` holds the reprepro configuration (suites `stonking` for Ubuntu 26.10 and `resolute` for 26.04, component `main`, amd64; arch-all debs go into amd64).
 - `publish.sh` adds the newest debs from `~/dusk-theme/packaging/dist` and the
   `dusk-archive-keyring` deb. It then exports a signed tree into `public/`.
 - `public/` is a worktree of the `gh-pages` branch. Each publish replaces it with
@@ -28,6 +28,12 @@ Pages at https://phlthydelphya.github.io/dusk-apt/.
     ./publish.sh
     git -C public push -f origin gh-pages
 
+The suites share one pool, so a package built for a second suite needs its own
+version. Build the 26.04 debs in an Ubuntu 26.04 container with
+`DUSK_VERSION_SUFFIX=~26.04` (`~/dusk-theme/packaging/build-debs.sh`), then:
+
+    ./publish.sh --suite resolute --dist DIR --deb FILE...
+
 Bump `keyring/VERSION` when the key or `dusk.sources` changes.
 
 ## Adding the repo by hand
@@ -36,6 +42,8 @@ Bump `keyring/VERSION` when the key or `dusk.sources` changes.
         https://phlthydelphya.github.io/dusk-apt/dusk-archive-keyring.gpg
     sudo curl -fsSLo /etc/apt/sources.list.d/dusk.sources \
         https://raw.githubusercontent.com/phlthydelphya/dusk-apt/main/keyring/dusk.sources
+    sudo sed -i "s/^Suites: .*/Suites: $(. /etc/os-release; echo "$VERSION_CODENAME")/" \
+        /etc/apt/sources.list.d/dusk.sources
 
 Then install `dusk-archive-keyring`. From then on apt keeps the key and the
 source up to date.

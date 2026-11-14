@@ -59,9 +59,15 @@ install -m 0644 "$here/keyring/dusk-archive-keyring.asc" "$here/public/dusk-arch
 
 # Landing page: the template with this suite's package list
 fpr=$(gpg --show-keys --with-colons "$here/keyring/dusk-archive-keyring.gpg" | awk -F: '$1 == "fpr" { print $10; exit }')
-# shellcheck disable=SC2016  # reprepro's own ${package}/${version} format
-rows=$(reprepro -b "$here" --list-format '<tr><td>${package}</td><td>${version}</td></tr>\n' list "$codename" | sort -u)
-SUITE=$codename FPR=$fpr ROWS=$rows DATE=$(date -u +%Y-%m-%d) python3 -I -c '
+# Every suite, whichever one this run published
+mapfile -t suites < <(awk '$1 == "Codename:" { print $2 }' "$here/conf/distributions")
+suite_list=$(printf '%s, ' "${suites[@]}")
+rows=
+for suite in "${suites[@]}"; do
+	# shellcheck disable=SC2016  # reprepro's own ${package}/${version} format
+	rows+=$(reprepro -b "$here" --list-format '<tr><td>${package}</td><td>${version}</td><td>'"$suite"'</td></tr>\n' list "$suite" | sort -u)$'\n'
+done
+SUITE=${suite_list%, } FPR=$fpr ROWS=$rows DATE=$(date -u +%Y-%m-%d) python3 -I -c '
 import os, sys
 page = open(sys.argv[1]).read()
 for key in ("SUITE", "FPR", "ROWS", "DATE"):

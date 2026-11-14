@@ -7,3 +7,13 @@ Architectures: amd64
 Components: main
 Description: Dusk packages for DuskOS
 SignWith: 5ABBE02B2511357B7F9A944BCB6A2678DF568386
+
+Origin: Dusk
+Label: Dusk
+Suite: resolute
+Codename: resolute
+Version: 26.04
+Architectures: amd64
+Components: main
+Description: Dusk packages for DuskOS
+SignWith: 5ABBE02B2511357B7F9A944BCB6A2678DF568386
