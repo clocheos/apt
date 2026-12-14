@@ -1,5 +1,5 @@
 Types: deb
-URIs: https://phlthydelphya.github.io/dusk-apt/
+URIs: https://clocheos.github.io/apt/
 Suites: stonking
 Components: main
 Signed-By: /usr/share/keyrings/dusk-archive-keyring.gpg
