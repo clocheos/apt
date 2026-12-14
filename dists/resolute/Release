@@ -1,0 +1,21 @@
+Origin: Dusk
+Label: Dusk
+Suite: resolute
+Codename: resolute
+Version: 26.04
+Date: Mon, 14 Dec 2026 21:44:47 UTC
+Architectures: amd64
+Components: main
+Description: Dusk packages for DuskOS
+MD5Sum:
+ ddf8fbcd52e2d54bbd20f1934e47bb7a 32214 main/binary-amd64/Packages
+ e67dd3790dce3568c0a08ddecc343cfd 11179 main/binary-amd64/Packages.gz
+ 70674e7cc45cfa503730e1faac38c6ba 132 main/binary-amd64/Release
+SHA1:
+ 4799e1f9540616468e67a0bca915e8c3823d4aef 32214 main/binary-amd64/Packages
+ 1dc677c952e752db0a3bcd093b1774907aefecca 11179 main/binary-amd64/Packages.gz
+ 214884a4ca0551fc24a93afe2cf1bdd6cbe726b7 132 main/binary-amd64/Release
+SHA256:
+ f4c795d5745544c1bc4fd43186f7ec1edd2563a6e45120f5c5e852cea2c0b912 32214 main/binary-amd64/Packages
+ 565d431eeb4a8a1e8bc3ad239bb2cbab35c76ff94a51509ce12142294da4d3df 11179 main/binary-amd64/Packages.gz
+ a6b73faffba53c931b84d2e6ad06381b11852e3621e27c9555575462eaa29458 132 main/binary-amd64/Release
