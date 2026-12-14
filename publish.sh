@@ -1,5 +1,5 @@
 #!/bin/bash
-# Add the newest Dusktop debs and the keyring deb to the repo, export a
+# Add the newest Dusktop debs, the keyring deb and clocheos-protection to the repo, export a
 # signed tree into public/ and commit it as the single gh-pages commit.
 # Pushing is a separate, manual step: git -C public push -f origin gh-pages
 # Usage: publish.sh [--dist DIR] [--deb FILE]... [--suite CODENAME]
@@ -34,7 +34,7 @@ fi
 
 mapfile -t debs < <("$here/scripts/latest-debs.sh" "$dist")
 ((${#debs[@]})) || { echo "no debs in $dist" >&2; exit 1; }
-debs+=("${extra[@]}" "$(bash "$here/keyring/build.sh" "$codename")")
+debs+=("${extra[@]}" "$(bash "$here/keyring/build.sh" "$codename")" "$(bash "$here/protection/build.sh")")
 
 for deb in "${debs[@]}"; do
 	# An already published version is skipped, a newer one replaces it.

@@ -36,6 +36,10 @@ version. Build the 26.04 debs in an Ubuntu 26.04 container with
 
 Bump `keyring/VERSION` when the key or `dusk.sources` changes.
 
+`protection/` builds `clocheos-protection`, which `publish.sh` adds to every
+suite: Warden Hub with Rescue Hub (`linuxre`). Rescue Hub ships only through it.
+Bump `protection/VERSION` when its dependencies or description change.
+
 ## Adding the repo by hand
 
     sudo curl -fsSLo /usr/share/keyrings/dusk-archive-keyring.gpg \
