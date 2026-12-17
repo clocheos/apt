@@ -1,5 +1,5 @@
 #!/bin/bash
-# Install the tools dusk-apt needs. Run with sudo.
+# Install the tools this repository needs. Run with sudo.
 set -euo pipefail
 if [[ $EUID -ne 0 ]]; then
 	echo "run with sudo: sudo $0" >&2

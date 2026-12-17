@@ -1,7 +1,7 @@
 #!/bin/bash
 # Build the dusk-archive-keyring deb: the repo's public key in
 # /usr/share/keyrings and a deb822 source that trusts it only for the
-# Dusk repo (Signed-By), never system-wide.
+# ClocheOS repo (Signed-By), never system-wide.
 # One deb per suite, since dusk.sources names the suite; the version ends in
 # the Ubuntu release, so upgrading to a newer release sorts higher.
 # Usage: build.sh [CODENAME]   (default stonking)
@@ -37,9 +37,9 @@ Multi-Arch: foreign
 Section: misc
 Priority: optional
 Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
-Description: GnuPG key and apt source for the Dusk package repository
- Installs the public key that signs the Dusk apt repository and an apt
- source that trusts that key for the Dusk repository only.
+Description: GnuPG key and apt source for the ClocheOS package repository
+ Installs the public key that signs the ClocheOS apt repository and an apt
+ source that trusts that key for the ClocheOS repository only.
 CONTROL
 
 mkdir -p "$here/out"

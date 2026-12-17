@@ -2,8 +2,8 @@
 
 The ClocheOS apt repository: signed packages for ClocheOS, served from
 GitHub Pages at https://clocheos.github.io/apt/ (source:
-https://github.com/clocheos/apt). Its packages and key keep their dusk-*
-names, which installed systems depend on.
+https://github.com/clocheos/apt). Its package, key and apt source names still
+use the old prefix, which installed systems depend on.
 
 - `conf/` holds the reprepro configuration (suites `stonking` for Ubuntu 26.10 and `resolute` for 26.04, component `main`, amd64; arch-all debs go into amd64).
 - `publish.sh` adds the newest debs from `~/dusk-theme/packaging/dist` and the
@@ -21,7 +21,7 @@ names, which installed systems depend on.
 
 1. `sudo scripts/install-deps.sh` installs reprepro.
 2. Create the signing key. It asks for a passphrase:
-   `gpg --quick-gen-key "Dusk Archive Signing Key" ed25519 sign 2y`
+   `gpg --quick-gen-key "ClocheOS Archive Signing Key" ed25519 sign 2y`
    Back up the secret key offline. Never commit it.
 3. `scripts/set-key.sh FINGERPRINT`
 
