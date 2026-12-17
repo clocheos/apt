@@ -2,4 +2,4 @@ Types: deb
 URIs: https://clocheos.github.io/apt/
 Suites: stonking
 Components: main
-Signed-By: /usr/share/keyrings/dusk-archive-keyring.gpg
+Signed-By: /usr/share/keyrings/clocheos-archive-keyring.gpg

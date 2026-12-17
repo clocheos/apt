@@ -27,13 +27,13 @@
 <p class="lead">Signed packages for ClocheOS: the desktop, Warden Hub and its endpoint agent. Suites <code>@SUITE@</code>, component <code>main</code>, amd64.</p>
 
 <h2>Add the repository</h2>
-<pre>sudo curl -fsSLo /usr/share/keyrings/dusk-archive-keyring.gpg \
-    https://clocheos.github.io/apt/dusk-archive-keyring.gpg
-sudo curl -fsSLo /etc/apt/sources.list.d/dusk.sources \
-    https://raw.githubusercontent.com/clocheos/apt/main/keyring/dusk.sources
-sudo sed -i "s/^Suites: .*/Suites: $(. /etc/os-release; echo "$VERSION_CODENAME")/" /etc/apt/sources.list.d/dusk.sources
+<pre>sudo curl -fsSLo /usr/share/keyrings/clocheos-archive-keyring.gpg \
+    https://clocheos.github.io/apt/clocheos-archive-keyring.gpg
+sudo curl -fsSLo /etc/apt/sources.list.d/clocheos.sources \
+    https://raw.githubusercontent.com/clocheos/apt/main/keyring/clocheos.sources
+sudo sed -i "s/^Suites: .*/Suites: $(. /etc/os-release; echo "$VERSION_CODENAME")/" /etc/apt/sources.list.d/clocheos.sources
 sudo apt update
-sudo apt install dusk-archive-keyring</pre>
+sudo apt install clocheos-archive-keyring</pre>
 <p>The key is trusted for this repository only (<code>Signed-By</code>). Fingerprint: <code>@FPR@</code></p>
 
 <h2>Packages</h2>
