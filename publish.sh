@@ -3,14 +3,14 @@
 # signed tree into public/ and commit it as the single gh-pages commit.
 # Pushing is a separate, manual step: git -C public push -f origin gh-pages
 # Usage: publish.sh [--dist DIR] [--deb FILE]... [--suite CODENAME]
-#   --dist DIR         directory of desktop debs (default ~/dusk-theme/packaging/dist)
-#   --deb FILE         one more deb built outside dusk-theme (e.g. shdefender,
+#   --dist DIR         directory of desktop debs (default ~/clocheos-desktop/packaging/dist)
+#   --deb FILE         one more deb built outside clocheos-desktop (e.g. shdefender,
 #                      libyara-x-capi1, security-hub); repeatable
 #   --suite CODENAME   distribution to publish into (default stonking)
 set -euo pipefail
 
 here=$(cd "$(dirname "$0")" && pwd)
-dist=$HOME/dusk-theme/packaging/dist
+dist=$HOME/clocheos-desktop/packaging/dist
 codename=stonking
 extra=()
 while (($#)); do
@@ -34,7 +34,8 @@ fi
 
 mapfile -t debs < <("$here/scripts/latest-debs.sh" "$dist")
 ((${#debs[@]})) || { echo "no debs in $dist" >&2; exit 1; }
-debs+=("${extra[@]}" "$(bash "$here/keyring/build.sh" "$codename")" "$(bash "$here/protection/build.sh")")
+mapfile -t keyring < <(bash "$here/keyring/build.sh" "$codename")
+debs+=("${extra[@]}" "${keyring[@]}" "$(bash "$here/protection/build.sh")")
 
 for deb in "${debs[@]}"; do
 	# An already published version is skipped, a newer one replaces it.
@@ -53,12 +54,12 @@ reprepro -b "$here" deleteunreferenced
 reprepro -b "$here" export "$codename"
 
 # Bootstrap key for people adding the repo by hand
-install -m 0644 "$here/keyring/dusk-archive-keyring.gpg" "$here/public/dusk-archive-keyring.gpg"
-install -m 0644 "$here/keyring/dusk-archive-keyring.asc" "$here/public/dusk-archive-keyring.asc"
+install -m 0644 "$here/keyring/clocheos-archive-keyring.gpg" "$here/public/clocheos-archive-keyring.gpg"
+install -m 0644 "$here/keyring/clocheos-archive-keyring.asc" "$here/public/clocheos-archive-keyring.asc"
 : >"$here/public/.nojekyll"
 
 # Landing page: the template with this suite's package list
-fpr=$(gpg --show-keys --with-colons "$here/keyring/dusk-archive-keyring.gpg" | awk -F: '$1 == "fpr" { print $10; exit }')
+fpr=$(gpg --show-keys --with-colons "$here/keyring/clocheos-archive-keyring.gpg" | awk -F: '$1 == "fpr" { print $10; exit }')
 # Every suite, whichever one this run published
 mapfile -t suites < <(awk '$1 == "Codename:" { print $2 }' "$here/conf/distributions")
 suite_list=$(printf '%s, ' "${suites[@]}")

@@ -21,6 +21,6 @@ sed -i '/^SignWith:/d; /^# SignWith/d' "$dist"
 printf 'SignWith: %s\n' "$fpr" >>"$dist"
 
 # Binary keyring, as Debian's and Ubuntu's keyring packages ship it
-gpg --batch --export "$fpr" >"$here/keyring/dusk-archive-keyring.gpg"
-gpg --batch --armor --export "$fpr" >"$here/keyring/dusk-archive-keyring.asc"
+gpg --batch --export "$fpr" >"$here/keyring/clocheos-archive-keyring.gpg"
+gpg --batch --armor --export "$fpr" >"$here/keyring/clocheos-archive-keyring.asc"
 echo "signing key set to $fpr"
