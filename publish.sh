@@ -1,9 +1,9 @@
 #!/bin/bash
-# Add the newest Dusktop debs, the keyring deb and clocheos-protection to the repo, export a
+# Add the newest desktop debs, the keyring deb and clocheos-protection to the repo, export a
 # signed tree into public/ and commit it as the single gh-pages commit.
 # Pushing is a separate, manual step: git -C public push -f origin gh-pages
 # Usage: publish.sh [--dist DIR] [--deb FILE]... [--suite CODENAME]
-#   --dist DIR         directory of Dusktop debs (default ~/dusk-theme/packaging/dist)
+#   --dist DIR         directory of desktop debs (default ~/dusk-theme/packaging/dist)
 #   --deb FILE         one more deb built outside dusk-theme (e.g. shdefender,
 #                      libyara-x-capi1, security-hub); repeatable
 #   --suite CODENAME   distribution to publish into (default stonking)
