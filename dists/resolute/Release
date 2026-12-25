@@ -1,0 +1,21 @@
+Origin: Dusk
+Label: Dusk
+Suite: resolute
+Codename: resolute
+Version: 26.04
+Date: Fri, 25 Dec 2026 23:22:58 UTC
+Architectures: amd64
+Components: main
+Description: ClocheOS packages
+MD5Sum:
+ 3466d47316946496c1c164da85d8f1ee 68681 main/binary-amd64/Packages
+ e5ef26f5f018504f2072e4219212e78d 19769 main/binary-amd64/Packages.gz
+ 1e0b2afecda80c8a8f5a173f9287ce7e 125 main/binary-amd64/Release
+SHA1:
+ c86c32ad8d10e76994a3da37247041c361743ad7 68681 main/binary-amd64/Packages
+ 5af8840b16d53d5fa6828b84b31079d260db53e7 19769 main/binary-amd64/Packages.gz
+ aab1281a222fb9449aa4b7c30c60108dfb26e9cc 125 main/binary-amd64/Release
+SHA256:
+ d07ddb3ff41d2aa02c03bad7bc2a91209e25c7849e31dea9d1d61177e8af6a32 68681 main/binary-amd64/Packages
+ 01d068de4c57048d0c5564e369368102064ed1080a4cdc55db7764ea87c6742e 19769 main/binary-amd64/Packages.gz
+ eb76ce1a1099537e51e1f04c2fe1325459cdaef1c904e247c5cb05abfd1c9a22 125 main/binary-amd64/Release

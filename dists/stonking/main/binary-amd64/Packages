@@ -1,0 +1,1426 @@
+Package: apphub
+Version: 0.1.0+20261208042424
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 1088
+Homepage: https://github.com/phlthydelphya/AppHub
+Depends: python3, python3-gi, python3-debian, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.7), gir1.2-glib-2.0, gir1.2-packagekitglib-1.0, gir1.2-appstream-1.0, packagekit, pkexec, gpg, squashfs-tools
+Recommends: flatpak, gir1.2-flatpak-1.0, snapd, gir1.2-snapd-2, timeshift, python3-apt, fwupd
+Conflicts: dusk-apphub
+Replaces: dusk-apphub
+Priority: optional
+Section: gnome
+Filename: pool/main/a/apphub/apphub_0.1.0+20261208042424_all.deb
+Size: 195084
+SHA256: ae48c2681f8b8e35397f515b857c7067111b95b9ca8236a89389131bbee36fb0
+SHA1: 1b7c655455125cde873d6dd9079ccd471130a5bd
+MD5sum: fd1f45c6260ffbee2c122d9f9b41c2cf
+Description: software center for APT, Flatpak, Snap and AppImage
+ AppHub is one place to find, install, update and remove apps from APT (through
+ PackageKit), Flatpak, Snap and AppImage. It also manages software sources,
+ mirrors, kernels and firmware, and can make a Timeshift restore point before
+ updates. A background service started at login checks for updates.
+
+Package: clocheos-about
+Version: 1.0+git20261218091243
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 84
+Homepage: https://github.com/clocheos
+Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
+Recommends: hwdata, pciutils
+Breaks: dusk-about (<< 1.0+git20261218091243)
+Replaces: dusk-about (<< 1.0+git20261218091243)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-about/clocheos-about_1.0+git20261218091243_all.deb
+Size: 8124
+SHA256: e7d7aa3e4104a6a602dd1fad1e8b73770c2ccf33eb68d36430418bcb7b6b2450
+SHA1: f0e3b7e5e209c089081e8c45a6a77d52d73183ab
+MD5sum: e8e98891f06c97b71c365034bac66ff7
+Description: About ClocheOS: this computer and ClocheOS Desktop
+ About ClocheOS is ClocheOS Desktop's About window: the device in its
+ icon-theme picture with its name, the ClocheOS Desktop version and the base
+ it runs on, and the processor, graphics, memory, storage, kernel and desktop.
+ The logo menu's About My System opens it. A fork of cupertino-aboutpane by
+ Art Fazil.
+
+Package: clocheos-apphub
+Version: 0.1.0+git20261218072123
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 1484
+Homepage: https://github.com/clocheos
+Depends: python3, python3-gi, python3-debian, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.7), gir1.2-glib-2.0, gir1.2-packagekitglib-1.0, gir1.2-appstream-1.0, packagekit, pkexec, gpg, squashfs-tools, clocheos-theme
+Recommends: flatpak, gir1.2-flatpak-1.0, snapd, gir1.2-snapd-2, timeshift, python3-apt, fwupd
+Conflicts: apphub
+Replaces: apphub, dusk-apphub (<< 0.1.0+git20261218072123)
+Breaks: dusk-apphub (<< 0.1.0+git20261218072123)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-apphub/clocheos-apphub_0.1.0+git20261218072123_all.deb
+Size: 216036
+SHA256: 5d062e1718ea10884c81293ca89c461d5bebbd350040a30d7f0a9c41fdfadbc3
+SHA1: 277620ee89cacbe937cc897b0116a314c72b2936
+MD5sum: 6055108a2a4e4bf25e619dd257ad990a
+Description: Cloche's software center (App Hub)
+ App Hub is Cloche's software center: one place to find, install, update and
+ remove apps from APT (through PackageKit), Flatpak, Snap and AppImage, with
+ Flatpak preferred and the others one click away, and to manage APT sources
+ through a polkit-guarded helper. Its colours follow the Cloche theme.
+ Firmware updates come from the LVFS through fwupd. A background service
+ started at login checks for updates, notifies about them and shows them in
+ the top bar; App Hub also answers GNOME Shell searches. It takes the place of
+ GNOME Software and update-notifier in the Cloche session; other sessions keep
+ them.
+
+Package: clocheos-archive-keyring
+Version: 2026.12.17+26.10
+Architecture: all
+Multi-Arch: foreign
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Breaks: dusk-archive-keyring (<< 2026.12.17)
+Priority: optional
+Section: misc
+Filename: pool/main/c/clocheos-archive-keyring/clocheos-archive-keyring_2026.12.17+26.10_all.deb
+Size: 12752
+SHA256: 2ece049a11139c1093a62dcc9bf9fd2266d58420f0c49798529b050256ddc209
+SHA1: b8d45d775eb57e8a5c3178481ae9af075ce0e4ae
+MD5sum: 9359a8546ba0d9e3a05d1272cc13e3f9
+Description: GnuPG key and apt source for the ClocheOS package repository
+ Installs the public key that signs the ClocheOS apt repository and an apt
+ source that trusts that key for the ClocheOS repository only.
+
+Package: clocheos-calendar
+Version: 0.1.0+git20261220194023
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 332
+Homepage: https://github.com/clocheos
+Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, gir1.2-edataserver-1.2, gir1.2-ecal-2.0, gir1.2-ical-3.0, clocheos-libcloche (>= 0.2.0+git20261224112740), dconf-gsettings-backend | gsettings-backend
+Recommends: evolution-data-server
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-calendar/clocheos-calendar_0.1.0+git20261220194023_all.deb
+Size: 40212
+SHA256: 92d2b5f7f132773f3d7e0b9c51dadb5edc1993d9227581798e2d1b0989606f5d
+SHA1: 749428f525c694cc5f2d26bf13ab6cc2305baec3
+MD5sum: 7a7322104f72eb0687640c09f80a26b9
+Description: ClocheOS's calendar (on libcloche)
+ Calendar is ClocheOS's calendar in the ClocheOS 1.0 design, built on
+ libcloche: month, week and day views beside the Cloche line, with its own app
+ ID (app.getcloche.Calendar).
+
+Package: clocheos-camerahub
+Version: 50.0+git20261220035311
+Architecture: amd64
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 6000
+Homepage: https://github.com/clocheos
+Depends: libadwaita-1-0 (>= 1.7~alpha), libc6 (>= 2.39), libcairo2 (>= 1.4.10), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.74.0), libglycin-2-0 (>= 2.0~beta), libglycin-gtk4-2-0 (>= 2.0~beta), libgraphene-1.0-0 (>= 1.5.4), libgstreamer-gl1.0-0 (>= 1.14.0), libgstreamer-plugins-base1.0-0 (>= 1.20.0), libgstreamer1.0-0 (>= 1.20.0), libgtk-4-1 (>= 4.15.4), libpango-1.0-0 (>= 1.14.0), gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-gl, gstreamer1.0-gtk4, gstreamer1.0-pipewire, v4l2loopback-dkms, v4l2loopback-utils, dconf-gsettings-backend | gsettings-backend
+Recommends: clocheos-fonts, gstreamer1.0-plugins-ugly, gstreamer1.0-libav, xdg-desktop-portal
+Provides: camera-hub
+Conflicts: camera-hub
+Replaces: camera-hub, dusk-camerahub (<< 50.0+git20261220035311)
+Breaks: dusk-camerahub (<< 50.0+git20261220035311)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-camerahub/clocheos-camerahub_50.0+git20261220035311_amd64.deb
+Size: 1713192
+SHA256: e83796edfe4ec588485213c1ba7a634ba6d82f318256ba8f9cf7daa5fc418f05
+SHA1: 233d777da289b166de5a5800b36e1db3eb3c5756
+MD5sum: 265c36de9cac07787601ce18c15a9dcd
+Description: Cloche's camera (a fork of GNOME Snapshot)
+ Camera Hub is Cloche's camera app, a fork of GNOME's Camera (Snapshot) 50.0:
+ pictures, videos and QR codes, with live looks (colour grades, including
+ imported .cube LUTs) applied on the GPU, every webcam control with named
+ presets that come back at sign-in and when a camera is plugged in, a
+ microphone picker with a level meter, Hand Mirror (a small preview window for
+ a quick look) and a teleprompter over the preview that never appears in the
+ picture. Its virtual camera sends the picture, look included, to browsers,
+ call apps and OBS as a camera named Camera Hub (a v4l2loopback device added
+ at boot). It replaces the older Python camera-hub control panel and keeps its
+ presets. Its own app ID (io.github.phlthydelphya.CameraHub).
+
+Package: clocheos-cast
+Version: 1.0+git20261213032040
+Architecture: amd64
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 8752
+Homepage: https://github.com/clocheos
+Depends: gnome-shell (>= 50), gstreamer1.0-pipewire, libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.32.0), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.14.0)
+Recommends: gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-libav, pulseaudio-utils
+Breaks: dusk-cast (<< 1.0+git20261213032040)
+Replaces: dusk-cast (<< 1.0+git20261213032040)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-cast/clocheos-cast_1.0+git20261213032040_amd64.deb
+Size: 2559744
+SHA256: 0c3f0c3e5482baf56255bb7ed91c0f8505bf25fd6c3da03896c3200c3c6ff520
+SHA1: b23137a5c799f429d84ef1505dae4a6beb14c29c
+MD5sum: 01711112e1d71d52eb7a04ac7700d0c0
+Description: Cloche Cast, casting to Chromecast and Miracast screens
+ Cloche Cast casts the screen, a window or a file from GNOME Shell to
+ Chromecast (Google Cast) and Miracast receivers. It is ClocheOS's fork of
+ GNOME Shell Cast: a Shell extension with a quick-settings toggle, and a
+ daemon the session bus starts on demand.
+
+Package: clocheos-cursors
+Version: 1.0+git20261220035311
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 9712
+Homepage: https://github.com/clocheos
+Breaks: dusk-cursors (<< 1.0+git20261220035311)
+Replaces: dusk-cursors (<< 1.0+git20261220035311)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-cursors/clocheos-cursors_1.0+git20261220035311_all.deb
+Size: 168360
+SHA256: d8134c5671cf4c3c6733d78ab8a2e2727ed7e42af50abd4b9b3274cd4f534257
+SHA1: e2942a7e6f51d998c2a1ee378167e66cd311a2cb
+MD5sum: a757590ca8a73a990edbbedaf03e2e4e
+Description: Cloche Cursors, ClocheOS's cursor theme
+ Cloche Cursors, ClocheOS's cursors in Linear Tangerine colours: a chocolate
+ body with a whipped-cream edge, tangerine busy arcs and badges. Names GNOME,
+ GTK, Qt and X use are all covered; anything else falls back to Adwaita.
+
+Package: clocheos-defaults
+Version: 1.0+git20261224112740
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 21756
+Homepage: https://github.com/clocheos
+Depends: dconf-cli, libglib2.0-bin, python3, python3-gi, gir1.2-glib-2.0, clocheos-theme (>= 1.0+git20261212234453), curt-plum-icon-set, clocheos-fonts, fonts-nunito, clocheos-cursors (>= 1.0+git20261212234453), clocheos-sounds
+Recommends: clocheos-session, clocheos-shell, clocheos-extensions, clocheos-gdm, libnotify-bin
+Breaks: dusk-defaults (<< 1.0+git20261224112740)
+Replaces: dusk-defaults (<< 1.0+git20261224112740)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-defaults/clocheos-defaults_1.0+git20261224112740_all.deb
+Size: 21359060
+SHA256: e1429492ce1d219f59279f5e00bb953a263a3cd2e702c11848be38ed23ca7376
+SHA1: 49b6d0f5e000b40021c9066a4c4866c8e262d360
+MD5sum: 18b055475ef28061045dc5752971348f
+Description: ClocheOS Desktop defaults, helpers and wallpapers
+ The settings ClocheOS Desktop starts with, as system dconf defaults (the
+ Linear Tangerine theme in Tangerine, the Cloche icons and cursors, the Plus
+ Jakarta Sans, Fraunces and CommitMono fonts, wallpaper, dock, extensions and
+ their settings), and the per-user helpers that apply them at login:
+ dusk-adopt (backs up the account's settings once, then applies ClocheOS
+ Desktop and moves the account off the retired Dusk themes, icons, cursors and
+ wallpapers) and dusk-accent (follows the accent colour chosen in Settings).
+ Also the ClocheOS wallpapers and account pictures, the Cloche Ptyxis palette
+ and the Firefox and Chrome themes.
+
+Package: clocheos-extensions
+Version: 1.0+git20261220035311
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 7876
+Homepage: https://github.com/clocheos
+Depends: gnome-shell (>= 50), gjs, fonts-nunito
+Recommends: clocheos-shell
+Breaks: dusk-extensions (<< 1.0+git20261220035311)
+Replaces: dusk-extensions (<< 1.0+git20261220035311)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-extensions/clocheos-extensions_1.0+git20261220035311_all.deb
+Size: 843124
+SHA256: d27e47ec0d7339225eb26aef7aa60905482520896a8b6b89f01272e44c0d4b2a
+SHA1: 1bf814ca780ab86cd2c00a68228824836d0c0c26
+MD5sum: 5c4e99c4ad34a0922621fcee70dab160
+Description: GNOME Shell extensions the ClocheOS Desktop session loads
+ The extensions ClocheOS's session mode loads besides ClocheOS Shell, at the
+ versions ClocheOS is tested with: Blur my Shell, Orbit global menu and
+ Desktop Icons NG (gtk4-ding), the last two patched for ClocheOS Shell's
+ blurred menus, and ClocheOS's lock screen extension. Nothing auto-updates
+ them; a newer ClocheOS build brings newer pins.
+
+Package: clocheos-filepicker
+Version: 1.0+git20261220021113
+Architecture: amd64
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 832
+Homepage: https://github.com/clocheos
+Depends: libadwaita-1-0 (>= 1.6~beta), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.62.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.13.5), libpango-1.0-0 (>= 1.14.0), xdg-desktop-portal (>= 1.18), xdg-desktop-portal-gtk
+Breaks: dusk-filepicker (<< 1.0+git20261220021113)
+Replaces: dusk-filepicker (<< 1.0+git20261220021113)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-filepicker/clocheos-filepicker_1.0+git20261220021113_amd64.deb
+Size: 297868
+SHA256: ab400bd795fd7b555aaaf5796ea862fc1ccd29e140e5e40be3b5e61e154bfa46
+SHA1: 356f3cab7e593c2af70eff3d9a087e4fc9f6c891
+MD5sum: 6bd4ecd09f63d4c90dba1971c9a42072
+Description: ClocheOS's file picker (the FileChooser portal)
+ The file picker every app gets on ClocheOS when it asks for a file: a backend
+ for xdg-desktop-portal's FileChooser, so Flatpak, Electron and browser apps
+ (and GTK apps set to use the portal) open, save and choose folders in one
+ picker drawn with Cloche's line. Places and devices down the side, the folder
+ as a grid of thumbnails or a list, search, and plain words on every button.
+ It ships /etc/xdg/xdg-desktop-portal/gnome-portals.conf, which sends file
+ choosers to it and to GTK's picker if it is missing.
+
+Package: clocheos-files
+Version: 51.0.1+git20261220021110
+Architecture: amd64
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 1676
+Homepage: https://github.com/clocheos
+Depends: libadwaita-1-0 (>= 1.7~alpha), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcloudproviders0 (>= 0.2.5), libdbusmenu-glib4 (>= 0.4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libglycin-2-0 (>= 2.0~beta), libglycin-gtk4-2-0 (>= 2.0~beta), libgnome-autoar-0-0 (>= 0.4.0), libgnome-desktop-4-2t64 (>= 42~beta), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.21.6), libicu78 (>= 78.1-1~), libnautilus-extension4 (>= 43~beta), libpango-1.0-0 (>= 1.37.5), libportal-gtk4-1 (>= 0.5), libportal1 (>= 0.7), libtinysparql-3.0-0 (>= 3.8.1), libunity9 (>= 3.4.6), libwayland-client0 (>= 1.20.0), libx11-6, nautilus (>= 1:51.0.1), nautilus (<< 1:51.0.1.~), nautilus-data (>= 1:51.0.1)
+Breaks: dusk-files (<< 51.0.1+git20261220021110)
+Replaces: dusk-files (<< 51.0.1+git20261220021110)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-files/clocheos-files_51.0.1+git20261220021110_amd64.deb
+Size: 481604
+SHA256: 099885c188abc698de4f99fbac54f3dab8bf69de62bf562dea96524554ac07d1
+SHA1: 0d505c1f6b4e835ae79237e17358e62987a8d3e8
+MD5sum: 62aaf0b8655c4d45de74e78fb4961e26
+Description: Files: ClocheOS's file manager (a fork of GNOME Files)
+ Files is ClocheOS Desktop's file manager, a fork of Nautilus (GNOME Files)
+ 51.0.1 with Ubuntu's changes. Under a Cloche theme it draws Cloche's line:
+ from the cloche round the open place, and on to what is selected; at rest it
+ closes the search pill, or goes round a running copy, its loop filling as the
+ copy goes. In the ClocheOS Desktop session it opens folders and answers for
+ the file manager; other sessions keep Nautilus, which stays installed beside
+ it and shares its settings. Its own app ID (io.github.phlthydelphya.Files)
+ and launcher (clocheos-files).
+
+Package: clocheos-fonts
+Version: 1.1+git20261220035311
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 2720
+Homepage: https://github.com/clocheos
+Breaks: dusk-fonts (<< 1.1+git20261220035311)
+Replaces: dusk-fonts (<< 1.1+git20261220035311)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-fonts/clocheos-fonts_1.1+git20261220035311_all.deb
+Size: 824424
+SHA256: d019549d4f1fe41b6a5a3a781ec26006d0958fcc564a4b998e306959c737e1da
+SHA1: b1a67502c269d52f6750aa24bc59a373694468c1
+MD5sum: 08f4ee4ec0682f13403bcff66820d491
+Description: ClocheOS's fonts: Plus Jakarta Sans, Fraunces, CommitMono and Easy-Read
+ The type ClocheOS Desktop uses: Plus Jakarta Sans for the interface, Fraunces
+ for long reading and CommitMono for code, and Atkinson Hyperlegible Next and
+ Victor Mono, the Easy-Read Fonts that Settings Hub offers under
+ Accessibility. All are under the SIL Open Font License 1.1.
+
+Package: clocheos-gdm
+Version: 1.0+git20261224112740
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 1976
+Homepage: https://github.com/clocheos
+Depends: gdm3, clocheos-fonts, fonts-nunito, curt-plum-icon-set, clocheos-cursors (>= 1.0+git20261212234453)
+Breaks: dusk-gdm (<< 1.0+git20261224112740)
+Replaces: dusk-gdm (<< 1.0+git20261224112740)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-gdm/clocheos-gdm_1.0+git20261224112740_all.deb
+Size: 88256
+SHA256: 97a5d601039e454c5ed5084c736920858ab5e2dcbe3e2105161e7fbe18bf591c
+SHA1: 573a9f8ed1a2dca8332803682d0325f216de14b6
+MD5sum: 8b763157b3078bdb62c97f8579474234
+Description: ClocheOS login screen theme
+ The ClocheOS login screen in Linear Tangerine: GDM's GNOME Shell theme on the
+ flat avocado ground, people on espresso seats, and Cloche's line running from
+ the clocheos lockup to the person signing in. It is made the default
+ gdm-theme.gresource alternative; GDM is set to the Nunito font, the Cloche
+ icons and cursors, and the dark scheme.
+
+Package: clocheos-gradia
+Version: 1.13.0+git20261212062232
+Architecture: amd64
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 2424
+Homepage: https://github.com/clocheos
+Depends: libc6 (>= 2.2.5), python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1, gir1.2-gtksource-5, gir1.2-soup-3.0, gir1.2-xdp-1.0, python3-pil
+Recommends: tesseract-ocr, python3-pytesseract
+Breaks: dusk-gradia (<< 1.13.0+git20261212062232)
+Replaces: dusk-gradia (<< 1.13.0+git20261212062232)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-gradia/clocheos-gradia_1.13.0+git20261212062232_amd64.deb
+Size: 809024
+SHA256: 307c4725fadccbc41fa32826c506e32d5d8fe5b8110da44147884e17ee7bf78e
+SHA1: 47c824982eb852ad4174bb1051bc412a2324dde5
+MD5sum: 33079fc759dfeded202ad90a785585aa
+Description: ClocheOS's screenshot annotator (a fork of Gradia)
+ Cloche Gradia annotates screenshots and images: arrows, text, shapes,
+ highlights, censoring, crop, backgrounds and OCR. It is a fork of Gradia
+ 1.13.0 styled for ClocheOS Desktop, with its own app ID
+ (io.github.phlthydelphya.DuskGradia).
+
+Package: clocheos-imageshub
+Version: 50.0.1+git20261220035342
+Architecture: amd64
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 9716
+Homepage: https://github.com/clocheos
+Depends: libadwaita-1-0 (>= 1.7~alpha), libc6 (>= 2.39), libcairo2 (>= 1.4.10), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.74.0), libgraphene-1.0-0 (>= 1.9.4), libgtk-4-1 (>= 4.15.4), libgweather-4-0t64 (>= 3.16.1), liblcms2-2 (>= 2.2+git20110628), libpango-1.0-0 (>= 1.14.0), libseccomp2 (>= 2.1.0), glycin-loaders, bubblewrap, rclone
+Recommends: clocheos-gradia, clocheos-fonts, gst-video-thumbnailer
+Breaks: dusk-imageshub (<< 50.0.1+git20261220035342), dusk-loupe (<< 50.0.1+git20261220035342)
+Replaces: dusk-imageshub (<< 50.0.1+git20261220035342), dusk-loupe (<< 50.0.1+git20261220035342)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-imageshub/clocheos-imageshub_50.0.1+git20261220035342_amd64.deb
+Size: 2651388
+SHA256: 2f87c771b22c4722f7a1c57b75509168d71d366c45fa9c2bb7b5e2e783b3e15b
+SHA1: c9d603f05ce87120e75ae6dd471146d7add1ccb9
+MD5sum: 7a1b2ccb72adb60780e2e14006e65b8c
+Description: ClocheOS's image viewer (a fork of GNOME Loupe)
+ Images Hub is ClocheOS's gallery and image viewer, a fork of GNOME's Image
+ Viewer (Loupe) 50.0 in Cloche's colours. The gallery shows your pictures and
+ videos by day, with favourites, screenshots, albums and search. Its Annotate
+ button opens the image in Cloche Gradia. It has its own app ID
+ (io.github.phlthydelphya.ImagesHub), confined by AppArmor like Ubuntu's
+ loupe, and is the ClocheOS Desktop session's default image viewer.
+
+Package: clocheos-libcloche
+Version: 0.2.0+git20261224112740
+Architecture: amd64
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 408
+Homepage: https://github.com/clocheos
+Depends: clocheos-libcloche-core (>= 0.2.0+git20261220035342), libadwaita-1-0 (>= 1.6~beta), libc6 (>= 2.4), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.76.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.13.5), clocheos-libcloche-core (= 0.2.0+git20261224112740), gir1.2-gtk-4.0, gir1.2-adw-1
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-libcloche/clocheos-libcloche_0.2.0+git20261224112740_amd64.deb
+Size: 72136
+SHA256: f30461c8dff9e2dff193c7866d1aa65a7dfc8ed6dc0189cafb8341f3e95cc9da
+SHA1: efb9a174ad4d81e5334660838d7afa7decd90e4b
+MD5sum: 9dbf8dc108cb96d53973e332f239801b
+Description: ClocheOS's shared widgets and look for GTK 4 apps
+ libcloche (Cloche-1) gives ClocheOS apps one look: the Linear Tangerine
+ stylesheet in every tone, light and dark, following the desktop; the ClocheOS
+ 1.0 shell with the Cloche line, drawn with ClocheCore; and shared widgets
+ such as the status header, banners, pills, empty pages, sidebar rows,
+ settings rows, the search pill and the About dialog. Apps in Python, Vala, C
+ or Rust use it through GObject Introspection or its C library. This package
+ has the shared library, its typelib and the design tokens.
+
+Package: clocheos-libcloche-core
+Version: 0.2.0+git20261224112740
+Architecture: amd64
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 300
+Homepage: https://github.com/clocheos
+Depends: libc6 (>= 2.35), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.83.0), gir1.2-glib-2.0, gir1.2-freedesktop
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-libcloche-core/clocheos-libcloche-core_0.2.0+git20261224112740_amd64.deb
+Size: 57452
+SHA256: 6d48e10a52af3f5446fef4234f5551e276723b18ed6c51a2fa41d0cb82e34f35
+SHA1: d1e3186ee2bb3e2d98f137857fc2b4ffa53a79a2
+MD5sum: c995c8afefd3f5e8023a1e21090d9de4
+Description: Cloche line geometry and tone colours for ClocheOS, without GTK
+ ClocheCore is the geometry of the Cloche line (the way down the rail, the
+ pill round the open name, the loops round the page's cards and the way into
+ the search), ported from App Hub, and every Linear Tangerine tone's colours,
+ from the design tokens. It needs only GLib, GObject and cairo, so GNOME Shell
+ (gi://ClocheCore) and every ClocheOS app draw the same line. The same library
+ holds ClocheIpc, the D-Bus interfaces ClocheOS apps use to talk to each
+ other. This package has the shared library and its GObject Introspection
+ typelibs.
+
+Package: clocheos-mailhub
+Version: 51.0+git20261219041624
+Architecture: amd64
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 15032
+Homepage: https://github.com/clocheos
+Depends: clocheos-libcloche (>= 0.2.0+git20261220035342), libadwaita-1-0 (>= 1.7~alpha), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libecal-2.0-3 (>= 3.17), libedataserver-1.2-27t64 (>= 3.45.2), libenchant-2-2 (>= 2.2.3), libfolks26 (>= 0.11.1), libgck-2-2 (>= 2.91.1), libgcr-4-4 (>= 3.8.0), libgdk-pixbuf-2.0-0 (>= 2.23.0), libgee-0.8-2 (>= 0.20.0), libglib2.0-0t64 (>= 2.80.0), libgmime-3.0-0t64 (>= 3.0.5), libgoa-1.0-0b (>= 3.5.90), libgraphene-1.0-0 (>= 1.5.4), libgstreamer-plugins-extra1.0-0 (>= 1.27.2), libgstreamer1.0-0 (>= 1.0.0), libgtk-4-1 (>= 4.13.8), libical3t64 (>= 3.0.0), libicu78 (>= 78.1-1~), libjavascriptcoregtk-6.0-1, libjson-glib-1.0-0 (>= 1.5.2), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libpeas-2-0 (>= 1.99.0), libsecret-1-0 (>= 0.7), libsoup-3.0-0 (>= 3.3.1), libsqlite3-0 (>= 3.20.0), libstemmer0d (>= 0+svn527), libunwind8, libwebkitgtk-6.0-4 (>= 2.39.91), libxml2-16 (>= 2.14.1), libytnef0, clocheos-libcloche (>= 0.2.0+git20261224112740), glib-networking, gnome-keyring | org.freedesktop.secrets, dconf-gsettings-backend | gsettings-backend
+Recommends: gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gnome-online-accounts
+Breaks: dusk-mailhub (<< 51.0+git20261219041624)
+Replaces: dusk-mailhub (<< 51.0+git20261219041624)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-mailhub/clocheos-mailhub_51.0+git20261219041624_amd64.deb
+Size: 2842680
+SHA256: c1f7f11a47738a68c6fdcc64b2c8ea8cc1c219ba5560d351ddd98aec44014892
+SHA1: d7deaf066f6d582fc29119ec0abde9a2169991fa
+MD5sum: 95e929addb80ae43025ff2509cef2489
+Description: ClocheOS's mail client (a fork of Convey)
+ Mail Hub is ClocheOS's email client, built around conversations. It is a fork
+ of Convey 51.0, the GTK4 and libadwaita fork of Geary, styled for ClocheOS
+ Desktop: a slim folder rail, a unified inbox first, row actions on hover,
+ fewer header buttons and a quiet reader. It reads IMAP, SMTP and Microsoft
+ accounts. Its own app ID (io.github.phlthydelphya.MailHub) and launcher
+ (mail-hub), so Geary or a Flathub Convey can still be installed beside it.
+
+Package: clocheos-plymouth
+Version: 1.0+git20261220035311
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 584
+Homepage: https://github.com/clocheos
+Depends: plymouth, plymouth-theme-spinner
+Breaks: dusk-plymouth (<< 1.0+git20261220035311)
+Replaces: dusk-plymouth (<< 1.0+git20261220035311)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-plymouth/clocheos-plymouth_1.0+git20261220035311_all.deb
+Size: 256596
+SHA256: c0974d73c7a313a6e939a1d61c666d36723506bbb8bc6d8573d2deb925c7b578
+SHA1: 43d2775a77d5cd95ca251436dad0ed2d761802cf
+MD5sum: 8506e8411f5d842f2342056e4911b447
+Description: ClocheOS boot splash and disk-unlock prompt (Plymouth)
+ The ClocheOS boot splash in Linear Tangerine: the maker's logo stays on
+ screen, and under it the cloche over the clocheos wordmark; the cloche's
+ plate, the solid line, is the loading bar, filling in Tangerine. The
+ disk-unlock (LUKS) prompt sits under the logo too, with the cloche as its
+ lock. Built on Plymouth's two-step engine, as Ubuntu's bgrt theme is.
+ Installing it makes it the default Plymouth theme and rebuilds the initramfs;
+ removing it hands the default back.
+
+Package: clocheos-protection
+Version: 2026.12.14
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Depends: wardenhub, security-hub, security-hub-firewall-mechanism, linuxre
+Priority: optional
+Section: metapackages
+Filename: pool/main/c/clocheos-protection/clocheos-protection_2026.12.14_all.deb
+Size: 12368
+SHA256: a4cf4a5759c46303bc2e9792938e050b63300f96fbb709e7dfa3559b8c9f6258
+SHA1: 4e760f54e958ae4f974e3723cedcf38942179f92
+MD5sum: 192f5cf55ad0aef37474a1aec12bfb74
+Description: ClocheOS protection: Warden Hub with Rescue Hub
+ Installs Warden Hub (live antivirus and Security Hub, its window) and
+ Rescue Hub, which keeps checkpoints of the system to go back to if an
+ update goes wrong. Rescue Hub works on a Btrfs root in subvolume @, the
+ layout the ClocheOS installer makes.
+
+Package: clocheos-qt-decoration
+Version: 1.0+git20261108203427
+Architecture: amd64
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 228
+Homepage: https://github.com/clocheos
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.11.2), libqt6waylandclient6 (>= 6.10.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), libqt6waylandclient6 (= 6.11.2+dfsg-4ubuntu2)
+Recommends: clocheos-theme
+Breaks: dusk-qt-decoration (<< 1.0+git20261108203427)
+Replaces: dusk-qt-decoration (<< 1.0+git20261108203427)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-qt-decoration/clocheos-qt-decoration_1.0+git20261108203427_amd64.deb
+Size: 56828
+SHA256: 335c8eeaa4008f5707c0269d7f49303d19f6d21012b17d90fe85d51d8b3d28a3
+SHA1: 425edd9a4b8f16997858bf8434fefdb0e49c5a54
+MD5sum: c9d3fc071f295cd08ff43a1196ec2f74
+Description: ClocheOS window bars for Qt 6 apps
+ The ClocheOS Qt Wayland window decoration: the title bar and window buttons
+ Qt 6 apps draw for themselves on GNOME, in ClocheOS's look (the window frame
+ colour, the title in the interface font, round buttons that light up in the
+ accent). Its colours follow the ClocheOS accent or wallpaper live
+ (~/.local/share/dusk/qt-decoration.conf, written by dusk-accent). Built
+ against Qt's private API, so it is tied to one Qt build; it sets
+ QT_WAYLAND_DECORATION=dusk for the session.
+
+Package: clocheos-session
+Version: 1.0+git20261220035311
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 80
+Homepage: https://github.com/clocheos
+Depends: gnome-shell (>= 50), gnome-session, gnome-shell-ubuntu-extensions, clocheos-shell, clocheos-theme
+Breaks: dusk-session (<< 1.0+git20261220035311)
+Replaces: dusk-session (<< 1.0+git20261220035311)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-session/clocheos-session_1.0+git20261220035311_all.deb
+Size: 3212
+SHA256: 2f202935ec8aa81150516e7d0a66898a12c8b030dffb96f4f97313c983c2d240
+SHA1: 9453d10ea22453510b48c7f77b5a2728176e372b
+MD5sum: 2fe3929d37552b1b7b8ec7266b4ba92b
+Description: ClocheOS Desktop session, the login screen's default
+ The ClocheOS Desktop session on the login screen: Ubuntu's GNOME session with
+ GNOME Shell in ClocheOS's own mode, which loads ClocheOS Shell and ClocheOS's
+ extensions with the session. Installing it makes ClocheOS Desktop the session
+ GDM starts for every user who has not chosen one (GDM's FallbackSession,
+ unless the admin set one); removing it hands that back. The Ubuntu session
+ stays available.
+
+Package: clocheos-settingshub
+Version: 0.1.0+git20261220035311
+Architecture: amd64
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 5368
+Homepage: https://github.com/clocheos
+Depends: libaccountsservice1 (>= 25.34.76), libadwaita-1-0 (>= 1.8~alpha), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcolord-gtk4-1t64 (>= 0.1.24), libcolord2 (>= 1.4.3), libcups2t64 (>= 1.7.0), libdrm2 (>= 2.4.3), libfontconfig1 (>= 2.12.6), libgcr-4-4 (>= 3.8.0), libgdk-pixbuf-2.0-0 (>= 2.30.1), libglib2.0-0t64 (>= 2.83.0), libgnome-bg-4-2t64 (>= 3.27.90), libgnome-bluetooth-ui-3.0-13 (>= 42~beta), libgnome-desktop-4-2t64 (>= 3.33.4), libgnome-qr-gtk-4-0 (>= 51~alpha), libgnutls30t64 (>= 3.7.0), libgoa-1.0-0b (>= 3.1.1), libgoa-backend-1.0-2 (>= 3.49.2), libgraphene-1.0-0 (>= 1.5.4), libgsound0t64 (>= 1.0.1), libgtk-4-1 (>= 4.23.1), libgtop-2.0-11 (>= 2.22.3), libgudev-1.0-0 (>= 146), libibus-1.0-5 (>= 1.5.2), libinsights1 (>= 1.0.0), libjson-glib-1.0-0 (>= 1.5.2), libkrb5-3 (>= 1.8+dfsg), libmalcontent-0-0 (>= 0.14~alpha), libmm-glib0 (>= 1.16.6), libnm0 (>= 1.52.0), libnma-gtk4-0 (>= 1.8.34), libpango-1.0-0 (>= 1.45.5), libpolkit-gobject-1-0 (>= 0.99), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libpwquality1 (>= 1.1.0), libsecret-1-0 (>= 0.7), libsmbclient0 (>= 2:4.0.3+dfsg1), libsoup-3.0-0 (>= 3.0.3), libsystemd0 (>= 257~rc1), libudisks2-0 (>= 2.0.0), libupower-glib3 (>= 0.99.8), libwacom9 (>= 2.0.0), libwhoopsie-preferences0 (>= 0.9), libxml2-16 (>= 2.14.1), gnome-control-center (>= 1:51), gnome-control-center (<< 1:52)
+Recommends: clocheos-themeshub
+Breaks: dusk-settingshub (<< 0.1.0+git20261220035311)
+Replaces: dusk-settingshub (<< 0.1.0+git20261220035311)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-settingshub/clocheos-settingshub_0.1.0+git20261220035311_amd64.deb
+Size: 1898752
+SHA256: 0fda8fb471346b0dd3b60699991e7273f32fc0301ee22441888f9978b553324c
+SHA1: 5c27dfcd09aa9033426235691b9f4f332118705a
+MD5sum: 34f86279c620f7479a2c3d683951cdb0
+Description: Settings Hub: system settings (a fork of GNOME Settings)
+ Settings Hub is the ClocheOS Desktop's system settings, a fork of GNOME
+ Settings (gnome-control-center) 51 with Ubuntu's changes: the same panels, in
+ its own app. It opens on Home, the computer at a glance, finds settings
+ inside panels, and adds Warden Hub and per-app portal permissions to Privacy.
+ Under a Cloche theme it draws Cloche's line, from the open panel to each
+ group of its settings. It shares the panels' data with GNOME Settings, which
+ stays installed beside it. Its own app ID
+ (io.github.phlthydelphya.SettingsHub) and launcher (settings-hub).
+
+Package: clocheos-shell
+Version: 1.0+git20261220100651
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 2120
+Homepage: https://github.com/clocheos
+Depends: gnome-shell (>= 50)
+Recommends: clocheos-theme, python3, resources, clocheos-libcloche-core
+Breaks: dusk-shell (<< 1.0+git20261220100651)
+Replaces: dusk-shell (<< 1.0+git20261220100651)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-shell/clocheos-shell_1.0+git20261220100651_all.deb
+Size: 224920
+SHA256: 46afe80454c1624e9183974c10b1cddecef0b61a36d63c06ee749f0175fcbe99
+SHA1: 927144be7d9db013f14a329dbcb496980bdaf0a4
+MD5sum: aa4073f9f959b1d3026f403157574c10
+Description: ClocheOS Shell, ClocheOS Desktop's GNOME Shell extension
+ ClocheOS Shell is the companion extension for ClocheOS Desktop: the start
+ button and app menu, the top-bar search, clipboard history with emoji, GIFs,
+ kaomoji and symbols, the notification drawer and dot, the top-bar and
+ quick-settings arrangers, the desktop menu, notification badges, rounded
+ window corners, and its stylesheets.
+
+Package: clocheos-sounds
+Version: 1.0+git20261218094034
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 1132
+Homepage: https://github.com/clocheos
+Depends: pipewire-bin | pulseaudio-utils, libglib2.0-bin
+Breaks: dusk-sounds (<< 1.0+git20261218094034)
+Replaces: dusk-sounds (<< 1.0+git20261218094034)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-sounds/clocheos-sounds_1.0+git20261218094034_all.deb
+Size: 826320
+SHA256: 8fbd3095be966c052190da643e5f50e8c4b89014923152aa1f4cbafc1738bbe9
+SHA1: f40e940f20a65ca3b4ae07e2de2cc05c76b549cd
+MD5sum: daf47f6f4210cfaf6ab686d04853dcd5
+Description: ClocheOS Sounds, ClocheOS Desktop's sound theme
+ ClocheOS's own sounds, synthesized for ClocheOS: soft electric piano, glass
+ bells and a warm pad in D-flat major. A login sound that rises through the
+ chord and a logout sound that falls back home, alert and dialog sounds
+ (information, question, warning, error), notification, chat and mail sounds,
+ and device, power, network, battery, screenshot, trash, alarm and call
+ sounds, named as the freedesktop sound naming spec asks; anything else falls
+ back to the freedesktop theme. The login and logout sounds play in the
+ ClocheOS Desktop and Ubuntu sessions when event sounds are on in Settings.
+
+Package: clocheos-theme
+Version: 1.0+git20261224112740
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 55120
+Homepage: https://github.com/clocheos
+Depends: sassc, python3, python3-gi, python3-pil, evolution-data-server, gir1.2-ecal-2.0, qt6-style-kvantum, qt-style-kvantum
+Recommends: curt-plum-icon-set, tesseract-ocr
+Breaks: dusk-theme (<< 1.0+git20261224112740)
+Replaces: dusk-theme (<< 1.0+git20261224112740)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-theme/clocheos-theme_1.0+git20261224112740_all.deb
+Size: 438396
+SHA256: 810d6e563c43213e3cae03550d826371dd177315797a2a4c47787a1dbb98a657
+SHA1: 22eb380fc8ff2a0426c63f034ef870a80931c5e5
+MD5sum: 13e39b9c6e5089dfe7ec231a12ccccc4
+Description: ClocheOS Desktop theme: GTK, GNOME Shell and Kvantum (Qt)
+ The Linear Tangerine GTK 3, GTK 4 / libadwaita, GNOME Shell and Kvantum (Qt
+ Widgets apps) themes in every Cloche accent (Cloche for Tangerine,
+ Cloche-<Name> for the pantry tones), each with its light scheme, an AppArmor
+ rule that lets confined GTK4 apps read the stylesheet, and the session
+ setting that gives Qt Widgets apps the Kvantum style.
+
+Package: clocheos-theme-unifier
+Version: 0.1.13+git20261112004632
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 1552
+Homepage: https://github.com/clocheos
+Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, libglib2.0-bin, sassc
+Recommends: dbus-daemon, flatpak, gnome-shell-extensions, qt5ct, qt6ct, clocheos-themeshub
+Provides: theme-unifier (= 0.1.13+git20261112004632)
+Conflicts: theme-unifier
+Replaces: theme-unifier, dusk-theme-unifier (<< 0.1.13+git20261112004632)
+Breaks: dusk-theme-unifier (<< 0.1.13+git20261112004632)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-theme-unifier/clocheos-theme-unifier_0.1.13+git20261112004632_all.deb
+Size: 159540
+SHA256: 48e782f546dd2c8258569bbb5a5985c0a877ace321963b32a411db2b57ce0ca4
+SHA1: 34ea578f61caf1cb36f01d91c0d89f00898ac481
+MD5sum: ce569f9b99f5523b73f946263c887b24
+Description: Theme Unifier: one GTK theme's colors across apps and the Shell
+ Theme Unifier reads the colors of an installed GTK3 theme and applies them,
+ with one Apply, to libadwaita apps, plain GTK4 apps, Flatpak apps, the GNOME
+ Shell (through the User Themes extension) and KDE/Qt apps (through qt5ct and
+ qt6ct). For libadwaita it can use the theme's own GTK4 styles; other
+ integrations carry colors where full styles are unavailable. Every change is
+ listed before it is made, and revert undoes exactly what was applied. A
+ per-user watcher follows light/dark and high contrast. The ClocheOS build of
+ the theme-unifier package: the engine and the theme-unifier command. Its
+ window is Themes Hub (clocheos-themeshub).
+
+Package: clocheos-themeshub
+Version: 0.1.0+git20261220021122
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 1800
+Homepage: https://github.com/clocheos
+Depends: python3 (>= 3.10), python3-gi (>= 3.52), gir1.2-gtk-4.0 (>= 4.10.0), gir1.2-adw-1 (>= 1.5.0), gir1.2-glib-2.0, gir1.2-pango-1.0, gir1.2-gudev-1.0 (>= 238), gir1.2-notify-0.7, gir1.2-gdesktopenums-3.0, gir1.2-gnomedesktop-4.0, gsettings-desktop-schemas (>= 46.0), gnome-settings-daemon, mutter-common, dconf-gsettings-backend | gsettings-backend, clocheos-theme-unifier (>= 0.1.13)
+Recommends: clocheos-shell
+Breaks: dusk-themeshub (<< 0.1.0+git20261220021122)
+Replaces: dusk-themeshub (<< 0.1.0+git20261220021122)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-themeshub/clocheos-themeshub_0.1.0+git20261220021122_all.deb
+Size: 189828
+SHA256: c084084bbed5cf307f6e6f67e8eb64bfe119b553ef88509d5f0c0faf56b99459
+SHA1: 35a571d3d6b822c331118f281f9611c1b883b613
+MD5sum: 788728bc8ba7a4bcc30f5f00aadacd6c
+Description: Themes Hub: themes and advanced GNOME settings (a fork of GNOME Tweaks)
+ Themes Hub is ClocheOS Desktop's appearance and advanced settings app, a fork
+ of GNOME Tweaks 49.0 with Theme Unifier built in. Appearance picks one GTK
+ theme and applies it to libadwaita, GTK4, Flatpak and Qt apps and the Shell,
+ with the cursor, icon and background beside it; Colors, Apps and Status show
+ what Theme Unifier did. A ClocheOS Shell section holds the ClocheOS Shell
+ extension's settings. Then Tweaks' fonts, sound, mouse and touchpad,
+ keyboard, windows and startup applications. Under a Cloche theme it draws
+ Cloche's line. Its own app ID (io.github.phlthydelphya.ThemesHub) and
+ launcher (themes-hub), so GNOME Tweaks can still be installed beside it.
+
+Package: clocheos-videoshub
+Version: 50.0.1+git20261219041624
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 1576
+Homepage: https://github.com/clocheos
+Depends: python3 (>= 3.12), python3-gi, python3-numpy, gir1.2-gtk-4.0 (>= 4.18), gir1.2-adw-1 (>= 1.8), gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gir1.2-gst-plugins-extra-1.0, gstreamer1.0-gtk4, gstreamer1.0-gl, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gir1.2-ges-1.0, clocheos-libcloche (>= 0.2.0+git20261224112740), dconf-gsettings-backend | gsettings-backend
+Recommends: gstreamer1.0-libav, gstreamer1.0-plugins-extra, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, mesa-va-drivers, gstreamer1.0-packagekit, gstreamer1.0-pipewire, pipewire-bin, v4l2loopback-dkms, whisper.cpp
+Breaks: dusk-videoshub (<< 50.0.1+git20261219041624), dusk-showtime (<< 50.0.1+git20261219041624)
+Replaces: dusk-videoshub (<< 50.0.1+git20261219041624), dusk-showtime (<< 50.0.1+git20261219041624)
+Priority: optional
+Section: gnome
+Filename: pool/main/c/clocheos-videoshub/clocheos-videoshub_50.0.1+git20261219041624_all.deb
+Size: 175432
+SHA256: 9e8aeb6117f1934a7162bd914e84188e0ef9af39431f49d4f056bbe557e71add
+SHA1: ecf4ac2733eef6efbc545adc7998a2c453dd4e1a
+MD5sum: 626d69cf4880e17b1f73fa46e122c08c
+Description: ClocheOS's video player (a fork of GNOME Showtime)
+ Videos Hub is ClocheOS's video player, a fork of GNOME's Video Player
+ (Showtime) 50.0: VLC-style playlists (open or drop folders, with subfolders,
+ naturally sorted; queue, shuffle, repeat, a playlist panel), hardware
+ decoding with an offer to install missing codecs, a clean capture mode for
+ OBS window capture (only the video, in a 16:9 frame), and a virtual camera
+ output that OBS and call apps can use (a v4l2loopback device labelled Videos
+ Hub; share/videos-hub/setup-virtual-camera.sh creates it). New Edit opens a
+ video editor on GStreamer Editing Services: one track of clips to split,
+ trim, move and remove, with undo, saved as .vhedit files. Its own app ID
+ (io.github.phlthydelphya.VideosHub).
+
+Package: curt-plum-icon-set
+Version: 1.0+git20261217042609
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 4328
+Homepage: https://github.com/clocheos/curt-plum-icon-set
+Depends: adwaita-icon-theme, hicolor-icon-theme
+Provides: dusk-cloche-icons
+Conflicts: dusk-cloche-icons
+Replaces: dusk-cloche-icons
+Priority: optional
+Section: gnome
+Filename: pool/main/c/curt-plum-icon-set/curt-plum-icon-set_1.0+git20261217042609_all.deb
+Size: 289840
+SHA256: 25458802e233a90f413894bbe7c4ffccbc8811a2500c8781d0964b767c0d23c2
+SHA1: c0f657ae34882eabc432f3ed45a0cb7536e97e78
+MD5sum: 7970ea6ac3a0148361e8342cb805163a
+Description: Curt Plum, ClocheOS's icon set
+ Round, flat app and place icons, and symbolic icons for the interface,
+ including the ClocheOS start button and logo. Anything Curt Plum does not draw
+ falls back to Adwaita and hicolor. The icons are CC-BY-SA-4.0.
+ .
+ It replaces dusk-cloche-icons and keeps the old theme name, Cloche, as a link.
+ Curt Plum is a PhlthyPhresh Production.
+
+Package: dusk-about
+Version: 1.0+git20261218091243
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-about (>= 1.0+git20261218091243)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-about/dusk-about_1.0+git20261218091243_all.deb
+Size: 1648
+SHA256: 3cfe7136f36e01360ca1edc24d8c19f39e80aa8711d67cf82db81399c825bf33
+SHA1: 6b1e718737ebf1c45303db87db965419cc8fd97a
+MD5sum: 5938c29172aec5d54fc18faa09149981
+Description: transitional package for clocheos-about
+ This package now installs clocheos-about, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-apphub
+Version: 0.1.0+git20261218072123
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-apphub (>= 0.1.0+git20261218072123)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-apphub/dusk-apphub_0.1.0+git20261218072123_all.deb
+Size: 1516
+SHA256: 373a1f4c6db1ec5de1be9e702e4b85fb0d25ae7d96790811d800d86542858f24
+SHA1: 42a83de56081352c6f3326ee331e45223ee8123d
+MD5sum: daf6f3bf3d681603521c045beacab4c3
+Description: transitional package for clocheos-apphub
+ This package now installs clocheos-apphub, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-archive-keyring
+Version: 2026.12.17+26.10
+Architecture: all
+Multi-Arch: foreign
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Depends: clocheos-archive-keyring (>= 2026.12.17+26.10)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-archive-keyring/dusk-archive-keyring_2026.12.17+26.10_all.deb
+Size: 12376
+SHA256: 595331b3d1592759286ef4e3f5801b3aa45a5db1ff0d33b585cd7285e44726d8
+SHA1: 0384ff9f5d683f4f1996b87d10029c96564ab79e
+MD5sum: 580cbd3a5776483f49faec9c2f3293c8
+Description: transitional package for clocheos-archive-keyring
+ This package now installs clocheos-archive-keyring and removes its own apt
+ source. It can be removed once that is installed.
+
+Package: dusk-camerahub
+Version: 50.0+git20261220035311
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-camerahub (>= 50.0+git20261220035311)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-camerahub/dusk-camerahub_50.0+git20261220035311_all.deb
+Size: 1772
+SHA256: b44c6b4d3d5a009c3b3dcb7887832993480b5469651a7995cfc4413ace275ab8
+SHA1: 421ac2b73c530d9226250ce10859a657ce94fb3e
+MD5sum: f0d0d40bfa506bc30b14fa9c9e87b7dd
+Description: transitional package for clocheos-camerahub
+ This package now installs clocheos-camerahub, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-cast
+Version: 1.0+git20261213032040
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-cast (>= 1.0+git20261213032040)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-cast/dusk-cast_1.0+git20261213032040_all.deb
+Size: 2808
+SHA256: ae47abf68fcfd3fbd6575a4f945ac63a5637fc38569af1e4ecc745e60b614a1e
+SHA1: a0c673f6fbd70d9738cdf3f15e8b8c94e2afa5a9
+MD5sum: e4cdb479b395a569d7d7edd90069bbc9
+Description: transitional package for clocheos-cast
+ This package now installs clocheos-cast, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-cursors
+Version: 1.0+git20261220035311
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-cursors (>= 1.0+git20261220035311)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-cursors/dusk-cursors_1.0+git20261220035311_all.deb
+Size: 1632
+SHA256: 16054cb620d6f1ef89b2a1086c7a756f17e41d90a63e2d20a2a4a30bc3d468c8
+SHA1: a149f2d4c6504d2b3201ccee5709d7dff8eb105e
+MD5sum: 3b6bdb70290ae8e5f601ed9eae9df0d1
+Description: transitional package for clocheos-cursors
+ This package now installs clocheos-cursors, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-defaults
+Version: 1.0+git20261224112740
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-defaults (>= 1.0+git20261224112740)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-defaults/dusk-defaults_1.0+git20261224112740_all.deb
+Size: 1740
+SHA256: 74fba774800a8940855e61839d0bf765416ab892fd706c1c8b1951c535b93f01
+SHA1: 727f7bb8d92af4e79572b50c0446f6a6878ab75e
+MD5sum: ba3708a5f42c7e9e6463eac073067ca1
+Description: transitional package for clocheos-defaults
+ This package now installs clocheos-defaults, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-extensions
+Version: 1.0+git20261220035311
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-extensions (>= 1.0+git20261220035311)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-extensions/dusk-extensions_1.0+git20261220035311_all.deb
+Size: 1836
+SHA256: d81a6a781e48541b81407b49b41f7176490ee39e85b95d206ba2cc604271f0ed
+SHA1: e3c921f6bad18515646d5e89905d5a2f92945c03
+MD5sum: 9e9ca88ccf3f040006b1da29d334f885
+Description: transitional package for clocheos-extensions
+ This package now installs clocheos-extensions, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-filepicker
+Version: 1.0+git20261220021113
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-filepicker (>= 1.0+git20261220021113)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-filepicker/dusk-filepicker_1.0+git20261220021113_all.deb
+Size: 1536
+SHA256: 579082276be533880ee5744516e2c736dee0e61bc7da9956150633724ab31865
+SHA1: f3d57c11098f532be0de996fef4edfef32c60e4a
+MD5sum: 8a18dbdcf27969be904879a5e492adb3
+Description: transitional package for clocheos-filepicker
+ This package now installs clocheos-filepicker, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-files
+Version: 51.0.1+git20261220021110
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-files (>= 51.0.1+git20261220021110)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-files/dusk-files_51.0.1+git20261220021110_all.deb
+Size: 1652
+SHA256: e57d09631d115eb1da247a7186de18188cfd3f1d4712553485f83c279850b122
+SHA1: c3d9229aef24c899d688ea9296117e4ab17f1f93
+MD5sum: 7db6119e12539bebf55683817864236b
+Description: transitional package for clocheos-files
+ This package now installs clocheos-files, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-fonts
+Version: 1.1+git20261220035311
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 32
+Homepage: https://github.com/clocheos
+Depends: clocheos-fonts (>= 1.1+git20261220035311)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-fonts/dusk-fonts_1.1+git20261220035311_all.deb
+Size: 3492
+SHA256: b42ed7e1653d61345bf9b1c424c8b2edbe3bebc4d041ac2ed43bc354f7b23f96
+SHA1: b5fd6d2ed5d47e31d96ff282b024cccabe03698e
+MD5sum: f9e19cb49f1353adad91791b8e211e90
+Description: transitional package for clocheos-fonts
+ This package now installs clocheos-fonts, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-gdm
+Version: 1.0+git20261224112740
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-gdm (>= 1.0+git20261224112740)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-gdm/dusk-gdm_1.0+git20261224112740_all.deb
+Size: 1920
+SHA256: efbda8b4d8af44f3deed392e38ce2f33b13adb567ebdcdca309bba222b003473
+SHA1: b927ec30ab41e315a44c7b139a609185bcbeb1f5
+MD5sum: b273b6d804731fb041d07a8512b89a87
+Description: transitional package for clocheos-gdm
+ This package now installs clocheos-gdm, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-gradia
+Version: 1.13.0+git20261212062232
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-gradia (>= 1.13.0+git20261212062232)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-gradia/dusk-gradia_1.13.0+git20261212062232_all.deb
+Size: 1660
+SHA256: 7f03d0057891d29f81c97db3abe8ed7ef86069da30acb5695399b70b9f3699a0
+SHA1: d294dd405bda77a5af251e70b293decac4016d68
+MD5sum: 9201f7c31235dfe60614547c96cefc0f
+Description: transitional package for clocheos-gradia
+ This package now installs clocheos-gradia, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-imageshub
+Version: 50.0.1+git20261220035342
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-imageshub (>= 50.0.1+git20261220035342)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-imageshub/dusk-imageshub_50.0.1+git20261220035342_all.deb
+Size: 1692
+SHA256: 74127d982f9aaa1044047dfeda9980ddaacc03d5898e8684ada103698dae68b9
+SHA1: 219cb8c8e96648c8380c0baf9ad1d136ce1be0f7
+MD5sum: 47e1a814346be8b78b633b4fb358bae8
+Description: transitional package for clocheos-imageshub
+ This package now installs clocheos-imageshub, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-loupe
+Version: 50.0.1+git20261220035342
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-imageshub (>= 50.0.1+git20261220035342)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-loupe/dusk-loupe_50.0.1+git20261220035342_all.deb
+Size: 1692
+SHA256: 2bc62f640e9d506caa5d6c3375221734959db18f7c7d015c3723bf440e042c72
+SHA1: 5c9722c79bfdef4613e0e1b8931ea6ab94b06edc
+MD5sum: aeb7516e1c48b5e10f9f66bcba29eda0
+Description: transitional package for clocheos-imageshub
+ This package now installs clocheos-imageshub, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-mailhub
+Version: 51.0+git20261219041624
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-mailhub (>= 51.0+git20261219041624)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-mailhub/dusk-mailhub_51.0+git20261219041624_all.deb
+Size: 2184
+SHA256: bc8a5c0827c5e156eceffeda99ef7752d0ac7f77c5370bc8bf0ae9eb758b8dbb
+SHA1: ef8616222a45ef4ae23ee1ab79117ab241b0c666
+MD5sum: e421b112af195a5a1bd604fb76c1c58c
+Description: transitional package for clocheos-mailhub
+ This package now installs clocheos-mailhub, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-plymouth
+Version: 1.0+git20261220035311
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-plymouth (>= 1.0+git20261220035311)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-plymouth/dusk-plymouth_1.0+git20261220035311_all.deb
+Size: 1548
+SHA256: 7a10e771985b84e6e991b7e1ccd2b21c3f1dbdab909b6d38fc89dcfa0ab1f177
+SHA1: 41b189460a24ed8cc973f2bab60631e095261707
+MD5sum: 5979856ef8f6043848007ba6e909a928
+Description: transitional package for clocheos-plymouth
+ This package now installs clocheos-plymouth, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-qt-decoration
+Version: 1.0+git20261108203427
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-qt-decoration (>= 1.0+git20261108203427)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-qt-decoration/dusk-qt-decoration_1.0+git20261108203427_all.deb
+Size: 1716
+SHA256: 3c78ab44edd12dfcff387bebeed14a478dd7a039c0450a4a151fdfbb2f8ae1e4
+SHA1: 6d5c71dfd4e971d8ce941930b5285369159c604b
+MD5sum: 411f04ea001a8350d4da1e70f0c23fb1
+Description: transitional package for clocheos-qt-decoration
+ This package now installs clocheos-qt-decoration, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-session
+Version: 1.0+git20261220035311
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-session (>= 1.0+git20261220035311)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-session/dusk-session_1.0+git20261220035311_all.deb
+Size: 1528
+SHA256: 9f3ab45d5e9f951544ffe78f2f97c6448c3bdae8408589c77005b0c47381ef59
+SHA1: 55ed80682d55c6e2317a36f6fbc8b7324799a4be
+MD5sum: e56dbdc5ad84f1183da7769ba9a7a07f
+Description: transitional package for clocheos-session
+ This package now installs clocheos-session, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-settingshub
+Version: 0.1.0+git20261220035311
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-settingshub (>= 0.1.0+git20261220035311)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-settingshub/dusk-settingshub_0.1.0+git20261220035311_all.deb
+Size: 2000
+SHA256: 8831666879ed6562b0659abaf0619835e7e7a453ac6a22662c0f64b2a49c528c
+SHA1: 0fbd8dfa730fc5ecfc6e2f4e8763bef4c7a51f9c
+MD5sum: 46083df94852d5b437595697d3c567a7
+Description: transitional package for clocheos-settingshub
+ This package now installs clocheos-settingshub, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-shell
+Version: 1.0+git20261220100651
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-shell (>= 1.0+git20261220100651)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-shell/dusk-shell_1.0+git20261220100651_all.deb
+Size: 1848
+SHA256: 8f9501c815eb46426e62fd35c490f381790dc4417ca85b29e4e7ec44d5f78048
+SHA1: a8c8d0b11bb4d03f06bc493fb74c9a77c6ff55c3
+MD5sum: f36e99c77e9f5c868c02e8c8d37490de
+Description: transitional package for clocheos-shell
+ This package now installs clocheos-shell, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-showtime
+Version: 50.0.1+git20261219041624
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-videoshub (>= 50.0.1+git20261219041624)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-showtime/dusk-showtime_50.0.1+git20261219041624_all.deb
+Size: 1660
+SHA256: f920d8937816c7303e7e5151d828396ec411baf8965ebc46131b1e8be74abf85
+SHA1: c1e81007bc719158877157c403d1abe43a7d496c
+MD5sum: 52149e2b4cb3c9ce7d08bd1c3c58ea07
+Description: transitional package for clocheos-videoshub
+ This package now installs clocheos-videoshub, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-sounds
+Version: 1.0+git20261218094034
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-sounds (>= 1.0+git20261218094034)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-sounds/dusk-sounds_1.0+git20261218094034_all.deb
+Size: 1688
+SHA256: 0acabd6a36b05f5120e2500bcba804890430efa1f2fc6e851864279e238f7f8f
+SHA1: c251a1a45c4ca8246411fc2c82bca01eb0f6d11a
+MD5sum: 0972183878c83f3f1cb20f031e30b49e
+Description: transitional package for clocheos-sounds
+ This package now installs clocheos-sounds, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-sticky-notes
+Version: 1.0.1
+Architecture: all
+Maintainer: phlthydelphya <phlthydelphya@users.noreply.github.com>
+Installed-Size: 214
+Depends: python3:any, python3-gi, gir1.2-glib-2.0, gir1.2-gtk-4.0 (>= 4.10), gir1.2-adw-1 (>= 1.5), gir1.2-graphene-1.0
+Recommends: tesseract-ocr, xdg-desktop-portal
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://github.com/phlthydelphya/StickyNotes
+Priority: optional
+Section: utils
+Filename: pool/main/d/dusk-sticky-notes/dusk-sticky-notes_1.0.1_all.deb
+Size: 44690
+SHA256: 72fde23186981d932b3ddf66104a249ace78c395d636f6b60b271837d57815e3
+SHA1: 7d45439b11679d429f1ae45275b4487e0d5577a5
+MD5sum: 23ef902ba42b3e2c40b1115be424bbae
+Description: colored sticky notes for GNOME
+ Sticky Notes keeps quick colored notes in a searchable list. Any note
+ can pop out into its own small window on the desktop.
+ .
+ Notes support bold, italic, underline, strikethrough, bullet,
+ numbered and check lists, links and images. Reminders pop a note out
+ with a notification. Screenshots go into a note through the desktop
+ portal, and with tesseract-ocr installed the text in images is
+ searchable. Notes also show up in the GNOME Activities search.
+
+Package: dusk-strata
+Version: 0.4.1+dusk20261108014545
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 116416
+Homepage: https://github.com/phlthydelphya/dusk-theme
+Depends: python3, python3-pil
+Recommends: papirus-icon-theme, yaru-theme-icon, librsvg2-bin
+Priority: optional
+Section: gnome
+Filename: pool/main/d/dusk-strata/dusk-strata_0.4.1+dusk20261108014545_all.deb
+Size: 14830716
+SHA256: ad2cddbf9c28b4d39c7943a0da2806ccf4af19156a6c8b6b0bd79db84ddfd1a6
+SHA1: 6d155fecd97726de66834c4cf9f7a8698001cd3b
+MD5sum: 017f9048575ebcbfe530494261b893a8
+Description: Dusk's icon engine and icon theme (Strata)
+ Strata draws Dusk's icons in the slab style (a pad with visible thickness and
+ a top sheen, an object stacked on it with a soft shadow) and recolors them
+ from a seed: the wallpaper, or the chosen accent. This package holds the
+ engine (Python module strata), which each account's dusk-wallpaper uses to
+ build its own icons, the default Strata icon theme, and the glyph sources for
+ apps Strata does not draw: the MoreWaita icon theme and Simple Icons' brand
+ logos.
+
+Package: dusk-theme
+Version: 1.0+git20261224112740
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-theme (>= 1.0+git20261224112740)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-theme/dusk-theme_1.0+git20261224112740_all.deb
+Size: 2120
+SHA256: 04bf53322bc767ea29c6e94b99bd2ce00d6f94c108cb0eada8191ff72adbcfd8
+SHA1: 372ba267d19190987035ca3b9ebb3eb260b1ce30
+MD5sum: 694520a18c0a082b0a04e4fb3e2cb13e
+Description: transitional package for clocheos-theme
+ This package now installs clocheos-theme, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-theme-unifier
+Version: 0.1.13+git20261112004632
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-theme-unifier (>= 0.1.13+git20261112004632)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-theme-unifier/dusk-theme-unifier_0.1.13+git20261112004632_all.deb
+Size: 1856
+SHA256: 3d90f06bc881707a570438118306471a9dd3f92fdb2816dab5258a6bdde3d844
+SHA1: a711ae95346a65517d8216157197b49ca781b3a6
+MD5sum: f27d949b7ae6534f87ec7dad8b999141
+Description: transitional package for clocheos-theme-unifier
+ This package now installs clocheos-theme-unifier, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-themeshub
+Version: 0.1.0+git20261220021122
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-themeshub (>= 0.1.0+git20261220021122)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-themeshub/dusk-themeshub_0.1.0+git20261220021122_all.deb
+Size: 1900
+SHA256: 6d5eb7d735653a0446c598d8d5cbd3fa248ad00f6ba1bed6478fba8452bbaa8d
+SHA1: ef4e8b5a37b4fecb87dbed5daa7ad721671fb412
+MD5sum: be9b45c78303f03974ecbbcad8cb9dab
+Description: transitional package for clocheos-themeshub
+ This package now installs clocheos-themeshub, its new name. It can be removed
+ once that is installed.
+
+Package: dusk-videoshub
+Version: 50.0.1+git20261219041624
+Architecture: all
+Maintainer: phlthydelphya <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 28
+Homepage: https://github.com/clocheos
+Depends: clocheos-videoshub (>= 50.0.1+git20261219041624)
+Priority: optional
+Section: oldlibs
+Filename: pool/main/d/dusk-videoshub/dusk-videoshub_50.0.1+git20261219041624_all.deb
+Size: 1648
+SHA256: 65d2c8cd61971a7432b68612d509f01d2eb70c9208a4e5547c8af85a322d74dc
+SHA1: 53ff8059299d111ff58a4468f73a0ce8b0718117
+MD5sum: cd38630074c7cfeb5f0bb726cf6fa0a5
+Description: transitional package for clocheos-videoshub
+ This package now installs clocheos-videoshub, its new name. It can be removed
+ once that is installed.
+
+Package: libyara-x-capi1
+Source: yara-x
+Version: 1.22.0-0shd1
+Architecture: amd64
+Maintainer: Security Hub Defender Maintainers <security-hub-defender@users.noreply.github.com>
+Installed-Size: 24812
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Multi-Arch: same
+Homepage: https://virustotal.github.io/yara-x/
+Priority: optional
+Section: libs
+Filename: pool/main/y/yara-x/libyara-x-capi1_1.22.0-0shd1_amd64.deb
+Size: 6419426
+SHA256: 4d5ae387e5090e28f8c0179b5aebef220dba3b5c768aff707124bdaadc9b1eae
+SHA1: c3b46e5414cea496e8fbc66b036d82009f728b9d
+MD5sum: 135801aea9c52ff8275969a8093c2e1a
+Description: YARA-X pattern matching library (C API, shared library)
+ YARA-X is a rewrite of YARA in Rust. This package carries the shared
+ library of its C API, used by Security Hub Defender to scan files and
+ process memory against YARA rules.
+
+Package: linuxre
+Version: 0.1.1
+Architecture: amd64
+Maintainer: a PhlthyPhresh Production <291215135+phlthydelphya@users.noreply.github.com>
+Installed-Size: 4298
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), btrfs-progs, dbus, polkitd
+Homepage: https://github.com/phlthydelphya/linuxre
+Priority: optional
+Section: admin
+Filename: pool/main/l/linuxre/linuxre_0.1.1_amd64.deb
+Size: 1333318
+SHA256: 433f5a729c0d2bd2b8f9beca1fe0ae4737c82f4778ac4fea1e5411ba35157d66
+SHA1: 96e5bc2526a1dd2caae37bb205225c3942431678
+MD5sum: 3844d8a97ea8643cd9e3303d7bcd1069
+Description: system checkpoints and rollback for a Btrfs root in subvolume @
+ LinuxRE takes read-only Btrfs checkpoints of the root and rolls the root
+ back to one at the next boot, while the home, log and state subvolumes
+ listed in persistent.list stay as they are. Warden Hub, when installed,
+ grades each checkpoint with a signed stamp.
+ .
+ This package provides linuxred (the org.linuxre.Manager1 D-Bus service),
+ the restore and package reconcile helpers, the rollback switch for dracut
+ and initramfs-tools, the APT hook and the polkit action. It activates only
+ on a root in Btrfs subvolume @ with /var/lib/linuxre on @linuxre, and it
+ never converts a layout: on any other root it stays installed and inactive.
+
+Package: security-hub
+Version: 0.5.6
+Architecture: all
+Maintainer: phlthydelphya <phlthydelphya@users.noreply.github.com>
+Installed-Size: 721
+Depends: init-system-helpers (>= 1.52), python3:any, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-glib-2.0, gir1.2-nm-1.0, network-manager, iproute2
+Recommends: security-hub-firewall-mechanism (= 0.5.6), shdefender (>= 0.1.2), ufw, update-manager, gir1.2-packagekitglib-1.0, packagekit, network-manager-openvpn-gnome, gir1.2-gudev-1.0, udisks2
+Suggests: clamav-daemon, clamav-freshclam, python3-nautilus, apfs-dkms
+Conflicts: security-center
+Replaces: security-center
+Provides: security-center
+Priority: optional
+Section: gnome
+Filename: pool/main/s/security-hub/security-hub_0.5.6_all.deb
+Size: 158178
+SHA256: 16b1af2fa4bd10f35cee12740ad90ba8e5b1287dc62a93ca0d149b80c4f0eb97
+SHA1: 9694aca5fb312de9e2421d53b0ebd36c41b0ffc1
+MD5sum: e13b70e514b4b4fe22de80d2c949b96c
+Description: GNOME dashboard for network and device security status
+ Shows NetworkManager connection and VPN state, UFW, AppArmor, Secure Boot,
+ root filesystem encryption and the locally cached update summary. Reports
+ unknown states explicitly instead of guessing.
+ .
+ UFW enable/disable buttons work only when security-hub-firewall-mechanism
+ is installed.
+ .
+ The Devices page (and a Drive menu in Files) unlocks BitLocker, VeraCrypt and
+ LUKS USB drives, opens Mac (APFS) drives, formats, encrypts and ejects.
+
+Package: security-hub-firewall-mechanism
+Source: security-hub
+Version: 0.5.6
+Architecture: all
+Maintainer: phlthydelphya <phlthydelphya@users.noreply.github.com>
+Installed-Size: 148
+Depends: python3:any, python3-gi, gir1.2-glib-2.0, ufw, nftables, polkitd | policykit-1, dbus, systemd
+Recommends: udisks2, pkexec | policykit-1, cryptsetup-bin, acl, exfatprogs, ntfs-3g, dosfstools
+Conflicts: security-center-firewall-mechanism
+Replaces: security-center-firewall-mechanism
+Provides: security-center-firewall-mechanism
+Priority: optional
+Section: gnome
+Filename: pool/main/s/security-hub/security-hub-firewall-mechanism_0.5.6_all.deb
+Size: 32060
+SHA256: 048d956ce3e3af869c6e5552e37c224a5cff65ff7646982bac623e4500fdff6f
+SHA1: 3f15cf86607600aafdfad2ae58074786fc523df5
+MD5sum: 42069d8cb337322c8997c6214f6bd576
+Description: Root D-Bus mechanism for Security Hub UFW controls
+ Narrow system service exposing GetStatus and SetEnabled on the system bus,
+ guarded by polkit admin authentication. Blocks further changes after an
+ unknown outcome until an administrator clears the marker file under
+ /run/security-hub and restarts the service.
+ .
+ Also ships the drive helpers started through pkexec (encrypt a USB drive
+ with VeraCrypt, change a VeraCrypt password, open an encrypted Mac drive),
+ their polkit actions, and udisks settings that turn on VeraCrypt detection
+ and open Mac drives read-only.
+
+Package: shdefender
+Version: 0.1.2
+Architecture: amd64
+Maintainer: Security Hub Defender Maintainers <security-hub-defender@users.noreply.github.com>
+Installed-Size: 55253
+Depends: libc6 (>= 2.34), libyara-x-capi1 (>= 1.22.0), init-system-helpers (>= 1.52), adduser, apparmor, clamav-daemon, clamav-freshclam, dbus
+Recommends: tetragon (>= 1.7.1), fangfrisch, libnotify-bin
+Suggests: fapolicyd
+Homepage: https://github.com/phlthydelphya/shdefender
+Priority: optional
+Section: admin
+Filename: pool/main/s/shdefender/shdefender_0.1.2_amd64.deb
+Size: 17390928
+SHA256: 29f0d7321a65d4a187d2dac179be421b1e0e8187e48ab1fb893165b655d55e62
+SHA1: edab00e4ec58d9537252fa542ba5e1427b63ebc0
+MD5sum: d2a3f312d4e29b3e56a335d36315d282
+Description: endpoint protection agent (real-time anti-malware and lightweight EDR)
+ Security Hub Defender combines ClamAV, YARA-X, package integrity checks and
+ Tetragon behavioral detection behind one daemon with a single scoring engine
+ and response tiers (log, alert, quarantine, kill). It is built for
+ Ubuntu-based distributions and selects a hardware profile (full, lite, thin)
+ at install time.
+ .
+ This package provides shdefenderd (the daemon), shdefenderctl (the CLI), the
+ systemd unit, AppArmor profile and default configuration.
+

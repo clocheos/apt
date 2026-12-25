@@ -1,0 +1,21 @@
+Origin: Dusk
+Label: Dusk
+Suite: stonking
+Codename: stonking
+Version: 26.10
+Date: Fri, 25 Dec 2026 23:22:26 UTC
+Architectures: amd64
+Components: main
+Description: ClocheOS packages
+MD5Sum:
+ bff7f514c9fe806f8d727f9133242322 71022 main/binary-amd64/Packages
+ 7760a5a0c73b6c204fd47a840fe8bf33 20587 main/binary-amd64/Packages.gz
+ 2d1371be5283fa27f305ac0d1791e76a 125 main/binary-amd64/Release
+SHA1:
+ 18a9293d00b1b552d78e0caab76d79643c56beb9 71022 main/binary-amd64/Packages
+ a3df6dcc0fe88e8ab62106246d76f821734f7c8a 20587 main/binary-amd64/Packages.gz
+ 7d5f06c717f64bd855c7375f6226839630de0bd2 125 main/binary-amd64/Release
+SHA256:
+ 9cdca39d4e59bde362ecc7521531fe7ac220a19ce0e3c7b7de3575ff4ff23e15 71022 main/binary-amd64/Packages
+ b3db06eda69909adaff6957dcd9b192b2bee75e9d73ab3ec73042671a9873a32 20587 main/binary-amd64/Packages.gz
+ 852b9701b9a5ded3762f8548946abb44638c360feafc5629c0fdb20a1b7eb701 125 main/binary-amd64/Release

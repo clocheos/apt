@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClocheOS packages</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f6f6f8; --fg: #1c1d22; --dim: #5d5f69; --card: #ffffff; --line: #dcdde3; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #141519; --fg: #e4e5ea; --dim: #9a9cab; --card: #1c1d23; --line: #2c2e36; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  p.lead { color: var(--dim); margin: 0 0 24px; }
+  h2 { font-size: 1.1rem; margin: 28px 0 8px; }
+  pre { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; overflow-x: auto; font-size: 0.85rem; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+  tr:last-child td { border-bottom: none; }
+  th { color: var(--dim); font-weight: 600; }
+  a { color: inherit; }
+  code { font-size: 0.9em; }
+</style>
+</head>
+<body>
+<main>
+<h1>ClocheOS packages</h1>
+<p class="lead">Signed packages for ClocheOS: the desktop, Warden Hub and its endpoint agent. Suites <code>stonking, resolute</code>, component <code>main</code>, amd64.</p>
+
+<h2>Add the repository</h2>
+<pre>sudo curl -fsSLo /usr/share/keyrings/clocheos-archive-keyring.gpg \
+    https://clocheos.github.io/apt/clocheos-archive-keyring.gpg
+sudo curl -fsSLo /etc/apt/sources.list.d/clocheos.sources \
+    https://raw.githubusercontent.com/clocheos/apt/main/keyring/clocheos.sources
+sudo sed -i "s/^Suites: .*/Suites: $(. /etc/os-release; echo "$VERSION_CODENAME")/" /etc/apt/sources.list.d/clocheos.sources
+sudo apt update
+sudo apt install clocheos-archive-keyring</pre>
+<p>The key is trusted for this repository only (<code>Signed-By</code>). Fingerprint: <code>5ABBE02B2511357B7F9A944BCB6A2678DF568386</code></p>
+
+<h2>Packages</h2>
+<table>
+<thead><tr><th>Package</th><th>Version</th><th>Suite</th></tr></thead>
+<tbody>
+<tr><td>apphub</td><td>0.1.0+20261208042424</td><td>stonking</td></tr>
+<tr><td>clocheos-about</td><td>1.0+git20261218091243</td><td>stonking</td></tr>
+<tr><td>clocheos-apphub</td><td>0.1.0+git20261218072123</td><td>stonking</td></tr>
+<tr><td>clocheos-archive-keyring</td><td>2026.12.17+26.10</td><td>stonking</td></tr>
+<tr><td>clocheos-calendar</td><td>0.1.0+git20261220194023</td><td>stonking</td></tr>
+<tr><td>clocheos-camerahub</td><td>50.0+git20261220035311</td><td>stonking</td></tr>
+<tr><td>clocheos-cast</td><td>1.0+git20261213032040</td><td>stonking</td></tr>
+<tr><td>clocheos-cursors</td><td>1.0+git20261220035311</td><td>stonking</td></tr>
+<tr><td>clocheos-defaults</td><td>1.0+git20261224112740</td><td>stonking</td></tr>
+<tr><td>clocheos-extensions</td><td>1.0+git20261220035311</td><td>stonking</td></tr>
+<tr><td>clocheos-filepicker</td><td>1.0+git20261220021113</td><td>stonking</td></tr>
+<tr><td>clocheos-files</td><td>51.0.1+git20261220021110</td><td>stonking</td></tr>
+<tr><td>clocheos-fonts</td><td>1.1+git20261220035311</td><td>stonking</td></tr>
+<tr><td>clocheos-gdm</td><td>1.0+git20261224112740</td><td>stonking</td></tr>
+<tr><td>clocheos-gradia</td><td>1.13.0+git20261212062232</td><td>stonking</td></tr>
+<tr><td>clocheos-imageshub</td><td>50.0.1+git20261220035342</td><td>stonking</td></tr>
+<tr><td>clocheos-libcloche</td><td>0.2.0+git20261224112740</td><td>stonking</td></tr>
+<tr><td>clocheos-libcloche-core</td><td>0.2.0+git20261224112740</td><td>stonking</td></tr>
+<tr><td>clocheos-mailhub</td><td>51.0+git20261219041624</td><td>stonking</td></tr>
+<tr><td>clocheos-plymouth</td><td>1.0+git20261220035311</td><td>stonking</td></tr>
+<tr><td>clocheos-protection</td><td>2026.12.14</td><td>stonking</td></tr>
+<tr><td>clocheos-qt-decoration</td><td>1.0+git20261108203427</td><td>stonking</td></tr>
+<tr><td>clocheos-session</td><td>1.0+git20261220035311</td><td>stonking</td></tr>
+<tr><td>clocheos-settingshub</td><td>0.1.0+git20261220035311</td><td>stonking</td></tr>
+<tr><td>clocheos-shell</td><td>1.0+git20261220100651</td><td>stonking</td></tr>
+<tr><td>clocheos-sounds</td><td>1.0+git20261218094034</td><td>stonking</td></tr>
+<tr><td>clocheos-theme</td><td>1.0+git20261224112740</td><td>stonking</td></tr>
+<tr><td>clocheos-themeshub</td><td>0.1.0+git20261220021122</td><td>stonking</td></tr>
+<tr><td>clocheos-theme-unifier</td><td>0.1.13+git20261112004632</td><td>stonking</td></tr>
+<tr><td>clocheos-videoshub</td><td>50.0.1+git20261219041624</td><td>stonking</td></tr>
+<tr><td>curt-plum-icon-set</td><td>1.0+git20261217042609</td><td>stonking</td></tr>
+<tr><td>dusk-about</td><td>1.0+git20261218091243</td><td>stonking</td></tr>
+<tr><td>dusk-apphub</td><td>0.1.0+git20261218072123</td><td>stonking</td></tr>
+<tr><td>dusk-archive-keyring</td><td>2026.12.17+26.10</td><td>stonking</td></tr>
+<tr><td>dusk-camerahub</td><td>50.0+git20261220035311</td><td>stonking</td></tr>
+<tr><td>dusk-cast</td><td>1.0+git20261213032040</td><td>stonking</td></tr>
+<tr><td>dusk-cursors</td><td>1.0+git20261220035311</td><td>stonking</td></tr>
+<tr><td>dusk-defaults</td><td>1.0+git20261224112740</td><td>stonking</td></tr>
+<tr><td>dusk-extensions</td><td>1.0+git20261220035311</td><td>stonking</td></tr>
+<tr><td>dusk-filepicker</td><td>1.0+git20261220021113</td><td>stonking</td></tr>
+<tr><td>dusk-files</td><td>51.0.1+git20261220021110</td><td>stonking</td></tr>
+<tr><td>dusk-fonts</td><td>1.1+git20261220035311</td><td>stonking</td></tr>
+<tr><td>dusk-gdm</td><td>1.0+git20261224112740</td><td>stonking</td></tr>
+<tr><td>dusk-gradia</td><td>1.13.0+git20261212062232</td><td>stonking</td></tr>
+<tr><td>dusk-imageshub</td><td>50.0.1+git20261220035342</td><td>stonking</td></tr>
+<tr><td>dusk-loupe</td><td>50.0.1+git20261220035342</td><td>stonking</td></tr>
+<tr><td>dusk-mailhub</td><td>51.0+git20261219041624</td><td>stonking</td></tr>
+<tr><td>dusk-plymouth</td><td>1.0+git20261220035311</td><td>stonking</td></tr>
+<tr><td>dusk-qt-decoration</td><td>1.0+git20261108203427</td><td>stonking</td></tr>
+<tr><td>dusk-session</td><td>1.0+git20261220035311</td><td>stonking</td></tr>
+<tr><td>dusk-settingshub</td><td>0.1.0+git20261220035311</td><td>stonking</td></tr>
+<tr><td>dusk-shell</td><td>1.0+git20261220100651</td><td>stonking</td></tr>
+<tr><td>dusk-showtime</td><td>50.0.1+git20261219041624</td><td>stonking</td></tr>
+<tr><td>dusk-sounds</td><td>1.0+git20261218094034</td><td>stonking</td></tr>
+<tr><td>dusk-sticky-notes</td><td>1.0.1</td><td>stonking</td></tr>
+<tr><td>dusk-strata</td><td>0.4.1+dusk20261108014545</td><td>stonking</td></tr>
+<tr><td>dusk-theme</td><td>1.0+git20261224112740</td><td>stonking</td></tr>
+<tr><td>dusk-themeshub</td><td>0.1.0+git20261220021122</td><td>stonking</td></tr>
+<tr><td>dusk-theme-unifier</td><td>0.1.13+git20261112004632</td><td>stonking</td></tr>
+<tr><td>dusk-videoshub</td><td>50.0.1+git20261219041624</td><td>stonking</td></tr>
+<tr><td>libyara-x-capi1</td><td>1.22.0-0shd1</td><td>stonking</td></tr>
+<tr><td>linuxre</td><td>0.1.1</td><td>stonking</td></tr>
+<tr><td>security-hub</td><td>0.5.6</td><td>stonking</td></tr>
+<tr><td>security-hub-firewall-mechanism</td><td>0.5.6</td><td>stonking</td></tr>
+<tr><td>shdefender</td><td>0.1.2</td><td>stonking</td></tr>
+<tr><td>clocheos-about</td><td>1.0+git20261218091243~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-apphub</td><td>0.1.0+git20261218072123~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-archive-keyring</td><td>2026.12.17+26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-calendar</td><td>0.1.0+git20261220194023~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-camerahub</td><td>50.0+git20261220035311~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-cast</td><td>1.0+git20261213032040~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-cursors</td><td>1.0+git20261220035311~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-defaults</td><td>1.0+git20261224112740~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-extensions</td><td>1.0+git20261220035311~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-filepicker</td><td>1.0+git20261220021113~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-fonts</td><td>1.1+git20261220035311~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-gdm</td><td>1.0+git20261224112740~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-gradia</td><td>1.13.0+git20261212062232~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-imageshub</td><td>50.0.1+git20261220035342~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-libcloche</td><td>0.2.0+git20261224112740~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-libcloche-core</td><td>0.2.0+git20261224112740~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-mailhub</td><td>51.0+git20261219041624~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-plymouth</td><td>1.0+git20261220035311~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-protection</td><td>2026.12.14</td><td>resolute</td></tr>
+<tr><td>clocheos-qt-decoration</td><td>1.0+git20261108203427~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-session</td><td>1.0+git20261220035311~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-settingshub</td><td>0.1.0+git20261220035311~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-shell</td><td>1.0+git20261220100651~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-sounds</td><td>1.0+git20261218094034~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-theme</td><td>1.0+git20261224112740~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-themeshub</td><td>0.1.0+git20261220021122~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-theme-unifier</td><td>0.1.13+git20261112004632~26.04</td><td>resolute</td></tr>
+<tr><td>clocheos-videoshub</td><td>50.0.1+git20261219041624~26.04</td><td>resolute</td></tr>
+<tr><td>curt-plum-icon-set</td><td>1.0+git20261217042609</td><td>resolute</td></tr>
+<tr><td>dusk-about</td><td>1.0+git20261218091243~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-apphub</td><td>0.1.0+git20261218072123~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-archive-keyring</td><td>2026.12.17+26.04</td><td>resolute</td></tr>
+<tr><td>dusk-camerahub</td><td>50.0+git20261220035311~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-cast</td><td>1.0+git20261213032040~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-cursors</td><td>1.0+git20261220035311~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-defaults</td><td>1.0+git20261224112740~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-extensions</td><td>1.0+git20261220035311~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-filepicker</td><td>1.0+git20261220021113~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-fonts</td><td>1.1+git20261220035311~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-gdm</td><td>1.0+git20261224112740~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-gradia</td><td>1.13.0+git20261212062232~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-imageshub</td><td>50.0.1+git20261220035342~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-loupe</td><td>50.0.1+git20261220035342~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-mailhub</td><td>51.0+git20261219041624~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-plymouth</td><td>1.0+git20261220035311~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-qt-decoration</td><td>1.0+git20261108203427~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-session</td><td>1.0+git20261220035311~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-settingshub</td><td>0.1.0+git20261220035311~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-shell</td><td>1.0+git20261220100651~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-showtime</td><td>50.0.1+git20261219041624~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-sounds</td><td>1.0+git20261218094034~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-staq</td><td>2.6.0+dusk20261109094625~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-strata</td><td>0.4.1+dusk20261108064545~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-theme</td><td>1.0+git20261224112740~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-themeshub</td><td>0.1.0+git20261220021122~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-theme-unifier</td><td>0.1.13+git20261112004632~26.04</td><td>resolute</td></tr>
+<tr><td>dusk-videoshub</td><td>50.0.1+git20261219041624~26.04</td><td>resolute</td></tr>
+<tr><td>libyara-x-capi1</td><td>1.22.0-0shd1</td><td>resolute</td></tr>
+<tr><td>linuxre</td><td>0.1.1</td><td>resolute</td></tr>
+<tr><td>security-hub</td><td>0.5.7</td><td>resolute</td></tr>
+<tr><td>security-hub-firewall-mechanism</td><td>0.5.7</td><td>resolute</td></tr>
+<tr><td>shdefender</td><td>0.1.2</td><td>resolute</td></tr>
+
+</tbody>
+</table>
+
+<p><a href="https://github.com/clocheos/apt">Source on GitHub</a> · updated 2026-12-25</p>
+</main>
+</body>
+</html>
