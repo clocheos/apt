@@ -50,6 +50,8 @@ for deb in "${debs[@]}"; do
 	fi
 	reprepro -b "$here" includedeb "$codename" "$deb"
 done
+# conf/override applies when a deb is added; this covers the ones added before it
+reprepro -b "$here" reoverride "$codename"
 reprepro -b "$here" deleteunreferenced
 reprepro -b "$here" export "$codename"
 

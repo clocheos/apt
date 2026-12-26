@@ -1,7 +1,8 @@
 #!/bin/bash
 # Build clocheos-archive-keyring: the repo's public key in /usr/share/keyrings
 # and a deb822 source that trusts it only for the ClocheOS repo (Signed-By),
-# never system-wide. Also build dusk-archive-keyring, the package's old name,
+# never system-wide. An apt rule keeps ClocheOS packages out of "apt
+# autoremove". Also build dusk-archive-keyring, the package's old name,
 # as an empty transitional package: it pulls in clocheos-archive-keyring and
 # removes its own apt source, so apt never sees two sources for one repo.
 # One pair of debs per suite, since the source names the suite; the version
@@ -48,9 +49,10 @@ install -D -m 0644 "$key" "$root/$pkg/usr/share/keyrings/$pkg.gpg"
 install -d "$root/$pkg/etc/apt/sources.list.d"
 sed "s/^Suites: .*/Suites: $codename/" "$here/clocheos.sources" >"$root/$pkg/etc/apt/sources.list.d/clocheos.sources"
 chmod 0644 "$root/$pkg/etc/apt/sources.list.d/clocheos.sources"
+install -D -m 0644 "$here/01clocheos" "$root/$pkg/etc/apt/apt.conf.d/01clocheos"
 install -D -m 0644 "$here/../LICENSE" "$root/$pkg/usr/share/doc/$pkg/copyright"
 install -d "$root/$pkg/DEBIAN"
-echo /etc/apt/sources.list.d/clocheos.sources >"$root/$pkg/DEBIAN/conffiles"
+printf '%s\n' /etc/apt/apt.conf.d/01clocheos /etc/apt/sources.list.d/clocheos.sources >"$root/$pkg/DEBIAN/conffiles"
 # Breaks makes apt upgrade the old package in the same run, so its source is
 # gone before apt reads the sources again.
 cat >"$root/$pkg/DEBIAN/control" <<CONTROL
@@ -64,7 +66,8 @@ Maintainer: $maintainer
 Breaks: $old (<< $renamed)
 Description: GnuPG key and apt source for the ClocheOS package repository
  Installs the public key that signs the ClocheOS apt repository and an apt
- source that trusts that key for the ClocheOS repository only.
+ source that trusts that key for the ClocheOS repository only. An apt rule
+ keeps "apt autoremove" from removing ClocheOS packages.
 CONTROL
 build "$root/$pkg" "$pkg"
 

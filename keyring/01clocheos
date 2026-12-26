@@ -1,0 +1,5 @@
+// ClocheOS packages are never "no longer required": many are installed only
+// because an old dusk-* package depends on them, so removing that one, or an
+// apt mark lost in a partial update, would let "apt autoremove" take the
+// session, the boot splash or the key for updates.
+APT::NeverAutoRemove { "^clocheos-"; "^dusk-"; };
