@@ -16,6 +16,8 @@ https://github.com/clocheos/apt).
   key in `/usr/share/keyrings/` and `/etc/apt/sources.list.d/clocheos.sources`
   with `Signed-By:`, so the key is trusted for this repo only. It also builds the
   package's old name as an empty transitional package (see Renamed packages).
+  Its apt rule, `01clocheos`, keeps `apt autoremove` from removing ClocheOS
+  packages.
 
 ## Setup
 
@@ -42,7 +44,7 @@ version. Build the 26.04 debs in an Ubuntu 26.04 container with
 
     ./publish.sh --suite resolute --dist DIR --deb FILE...
 
-Bump `keyring/VERSION` when the key or `clocheos.sources` changes.
+Bump `keyring/VERSION` when the key, `clocheos.sources` or `01clocheos` changes.
 
 `protection/` builds `clocheos-protection`, which `publish.sh` adds to every
 suite: Warden Hub with Rescue Hub (`linuxre`). Rescue Hub ships only through it.
@@ -72,6 +74,13 @@ them.
 
 `dusk-archive-keyring` also removes its `dusk.sources`, so apt never reads two
 sources for this repository with different `Signed-By` keys.
+
+`conf/override` publishes the old names in section `gnome`, whatever the deb
+says. In `oldlibs`, apt moves the "installed by hand" mark from the old name to
+the new one as soon as it plans the upgrade. When AppHub updates a single
+package, PackageKit saves those marks without installing the new names, and the
+next `apt autoremove` removes the old packages: the session, the boot splash
+and the archive key among them.
 
 Still to do once installed systems have moved over:
 
