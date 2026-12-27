@@ -65,7 +65,7 @@ source up to date.
 Every package that started with `dusk-` now starts with `clocheos-`, the
 keyring included. For one release the old names stay in the repository as
 empty transitional packages: each depends on its new name, and each new
-package `Breaks` and `Replaces` the old one, so `apt upgrade` or AppHub moves
+package `Breaks` and `Replaces` the old one, so `apt upgrade` or App Hub moves
 an installed system over in one run. `apt-get upgrade` holds the old names
 back, because it never installs new packages; `apt-get dist-upgrade` takes
 them.
@@ -81,6 +81,6 @@ Still to do once installed systems have moved over:
 - Change `Origin` and `Label` in `conf/distributions`. apt refuses a repository
   whose Origin or Label changed until each machine accepts the change once
   (`sudo apt update` and answering yes, or
-  `sudo apt-get update --allow-releaseinfo-change`), and AppHub's update check
+  `sudo apt-get update --allow-releaseinfo-change`), and App Hub's update check
   fails until then.
 - Stop pushing to the `dusk-apt` remote.
