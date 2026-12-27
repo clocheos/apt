@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Dusk
+Label: Dusk
+Suite: stonking
+Codename: stonking
+Version: 26.10
+Date: Sun, 27 Dec 2026 15:19:13 UTC
+Architectures: amd64
+Components: main
+Description: ClocheOS packages
+MD5Sum:
+ 7c4d32001616e5c1dc0dab44ddd6feb8 71023 main/binary-amd64/Packages
+ bfafbb0a672d38c18dacbeb87f919eb7 20583 main/binary-amd64/Packages.gz
+ 2d1371be5283fa27f305ac0d1791e76a 125 main/binary-amd64/Release
+SHA1:
+ 562f06ad5e23ed51a4cdf6cf388b3e3d8dfd964e 71023 main/binary-amd64/Packages
+ 0b662bca63867958ae84c62da64d22d3ea4511a0 20583 main/binary-amd64/Packages.gz
+ 7d5f06c717f64bd855c7375f6226839630de0bd2 125 main/binary-amd64/Release
+SHA256:
+ 9084675bcff8821bd9d2153601b7edd4edbe7586688dbbec13eb1fe7e99816f9 71023 main/binary-amd64/Packages
+ c79a374ead6d3a9ab0fba77709e6b19521f2547bf95432e36431ef23a22a92c0 20583 main/binary-amd64/Packages.gz
+ 852b9701b9a5ded3762f8548946abb44638c360feafc5629c0fdb20a1b7eb701 125 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRau+ArJRE1e3+alEvLaiZ431aDhgUCazEscgAKCRDLaiZ431aD
+hnVIAQCsoOVRmv+iuFazsi1NNaiJZzPFvOMLbsaiwGK/Mc46wQD+L/ymcKeP4zSi
+AfR5kK++3nluO1lJ0fru6CFjiud+7w8=
+=HRPw
+-----END PGP SIGNATURE-----

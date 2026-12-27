@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Dusk
+Label: Dusk
+Suite: resolute
+Codename: resolute
+Version: 26.04
+Date: Sun, 27 Dec 2026 15:19:32 UTC
+Architectures: amd64
+Components: main
+Description: ClocheOS packages
+MD5Sum:
+ 8fb1bd7d21b3cd796396ae25f450ab57 69865 main/binary-amd64/Packages
+ a3742757cb372732762e425c5da0d8a1 20009 main/binary-amd64/Packages.gz
+ 1e0b2afecda80c8a8f5a173f9287ce7e 125 main/binary-amd64/Release
+SHA1:
+ e8f1a27bd5f5ca0f4092e24cb79acc20acf078f5 69865 main/binary-amd64/Packages
+ 267a0e9dadfebe392dade868cdc136e3fe7729aa 20009 main/binary-amd64/Packages.gz
+ aab1281a222fb9449aa4b7c30c60108dfb26e9cc 125 main/binary-amd64/Release
+SHA256:
+ 1c6afa7ade9cc6b7b7092662c2db635723a3e7a01fa09968a72795b3896d33c2 69865 main/binary-amd64/Packages
+ 6d411aa1379c6a8149780989326981478c983fb46d714d130c0f2b38b29e6f17 20009 main/binary-amd64/Packages.gz
+ eb76ce1a1099537e51e1f04c2fe1325459cdaef1c904e247c5cb05abfd1c9a22 125 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRau+ArJRE1e3+alEvLaiZ431aDhgUCazEshAAKCRDLaiZ431aD
+hoKYAP4+PEgJOMH3whqKOTHY8t7v2Qx/iuttEa9EZD81NzdLdAEArreJB9Wd++Qk
+rC5k7KyUrCgFV3BW54g9EhP2ZnADSAA=
+=tYI8
+-----END PGP SIGNATURE-----
